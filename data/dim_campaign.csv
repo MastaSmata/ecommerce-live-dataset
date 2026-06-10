@@ -1,0 +1,920 @@
+campaign_id,campaign_type,channel,start_date,end_date,total_revenue,campaign_name,budget,channel_id
+BRA_001,Brand Awareness,Affiliate Marketing,2025-02-21,2026-06-11,2337.515,Brand Awareness - BRA_001,350,101
+BRA_001,Brand Awareness,Amazon Marketplace,2025-02-03,2025-08-28,899.3300000000002,Brand Awareness - BRA_001,134,102
+BRA_001,Brand Awareness,Email Marketing,2025-01-08,2026-06-10,7261.87,Brand Awareness - BRA_001,1089,103
+BRA_001,Brand Awareness,Facebook Ads,2025-01-20,2026-02-20,6052.71,Brand Awareness - BRA_001,907,104
+BRA_001,Brand Awareness,Influencer Marketing,2025-01-13,2026-06-05,3014.36,Brand Awareness - BRA_001,452,105
+BRA_001,Brand Awareness,Instagram Ads,2025-02-05,2026-06-07,5954.09,Brand Awareness - BRA_001,893,106
+BRA_001,Brand Awareness,Mobile App,2025-01-24,2026-06-01,8660.1,Brand Awareness - BRA_001,1299,107
+BRA_001,Brand Awareness,Organic Search,2025-01-14,2026-02-26,8806.6825,Brand Awareness - BRA_001,1321,108
+BRA_001,Brand Awareness,Paid Search,2025-01-10,2026-06-14,5527.585,Brand Awareness - BRA_001,829,109
+BRA_001,Brand Awareness,Referral Program,2025-01-28,2026-01-31,565.6700000000001,Brand Awareness - BRA_001,84,110
+BRA_001,Brand Awareness,TikTok Ads,2025-01-15,2026-02-20,5138.450000000001,Brand Awareness - BRA_001,770,111
+BRA_001,Brand Awareness,Website (Direct),2025-01-04,2026-06-15,8422.2,Brand Awareness - BRA_001,1263,112
+BRA_001,Brand Awareness,YouTube Ads,2025-08-07,2025-08-07,95.88,Brand Awareness - BRA_001,14,113
+BRA_002,Brand Awareness,Affiliate Marketing,2025-01-08,2025-08-16,1519.5,Brand Awareness - BRA_002,227,101
+BRA_002,Brand Awareness,Amazon Marketplace,2025-02-22,2026-06-08,513.5899999999999,Brand Awareness - BRA_002,77,102
+BRA_002,Brand Awareness,Email Marketing,2025-01-13,2026-02-21,4088.35,Brand Awareness - BRA_002,613,103
+BRA_002,Brand Awareness,Facebook Ads,2025-01-03,2026-01-22,5823.21,Brand Awareness - BRA_002,873,104
+BRA_002,Brand Awareness,Influencer Marketing,2025-01-07,2026-02-28,8574.7,Brand Awareness - BRA_002,1286,105
+BRA_002,Brand Awareness,Instagram Ads,2025-02-15,2026-06-13,4870.31,Brand Awareness - BRA_002,730,106
+BRA_002,Brand Awareness,Mobile App,2025-01-02,2026-02-21,9906.365,Brand Awareness - BRA_002,1485,107
+BRA_002,Brand Awareness,Organic Search,2025-02-07,2026-06-08,9874.369999999999,Brand Awareness - BRA_002,1481,108
+BRA_002,Brand Awareness,Paid Search,2025-01-09,2026-06-14,8087.5,Brand Awareness - BRA_002,1213,109
+BRA_002,Brand Awareness,Referral Program,2025-06-27,2025-08-31,499.88,Brand Awareness - BRA_002,74,110
+BRA_002,Brand Awareness,TikTok Ads,2025-02-01,2026-01-30,7357.12,Brand Awareness - BRA_002,1103,111
+BRA_002,Brand Awareness,Website (Direct),2025-01-09,2026-06-09,11923.955,Brand Awareness - BRA_002,1788,112
+BRA_002,Brand Awareness,WhatsApp Campaign,2025-02-14,2026-02-27,1189.7,Brand Awareness - BRA_002,178,114
+BRA_002,Brand Awareness,YouTube Ads,2025-01-01,2026-06-07,3939.1300000000006,Brand Awareness - BRA_002,590,113
+BRA_003,Brand Awareness,Affiliate Marketing,2025-02-18,2025-08-30,1205.0800000000002,Brand Awareness - BRA_003,180,101
+BRA_003,Brand Awareness,Amazon Marketplace,2025-07-26,2026-01-08,1239.2,Brand Awareness - BRA_003,185,102
+BRA_003,Brand Awareness,Email Marketing,2025-01-17,2026-06-10,7497.044999999999,Brand Awareness - BRA_003,1124,103
+BRA_003,Brand Awareness,Facebook Ads,2025-01-05,2026-06-12,8486.185,Brand Awareness - BRA_003,1272,104
+BRA_003,Brand Awareness,Influencer Marketing,2025-01-06,2026-06-06,1366.985,Brand Awareness - BRA_003,205,105
+BRA_003,Brand Awareness,Instagram Ads,2025-01-30,2026-02-28,6446.6775,Brand Awareness - BRA_003,967,106
+BRA_003,Brand Awareness,Mobile App,2025-01-08,2026-01-13,4023.75,Brand Awareness - BRA_003,603,107
+BRA_003,Brand Awareness,Organic Search,2025-01-10,2026-06-13,12160.84,Brand Awareness - BRA_003,1824,108
+BRA_003,Brand Awareness,Paid Search,2025-01-05,2026-06-07,8993.615,Brand Awareness - BRA_003,1349,109
+BRA_003,Brand Awareness,Referral Program,2025-01-24,2026-02-13,7034.6745,Brand Awareness - BRA_003,1055,110
+BRA_003,Brand Awareness,TikTok Ads,2025-06-12,2026-02-22,5170.97,Brand Awareness - BRA_003,775,111
+BRA_003,Brand Awareness,Website (Direct),2025-01-02,2026-06-14,16581.705,Brand Awareness - BRA_003,2487,112
+BRA_003,Brand Awareness,WhatsApp Campaign,2025-01-08,2026-01-18,115.86000000000001,Brand Awareness - BRA_003,17,114
+BRA_003,Brand Awareness,YouTube Ads,2025-02-14,2026-02-09,1599.52,Brand Awareness - BRA_003,239,113
+BRA_004,Brand Awareness,Affiliate Marketing,2025-06-18,2026-02-24,1399.9,Brand Awareness - BRA_004,209,101
+BRA_004,Brand Awareness,Amazon Marketplace,2025-01-06,2026-02-04,1866.56,Brand Awareness - BRA_004,279,102
+BRA_004,Brand Awareness,Email Marketing,2025-01-22,2026-02-28,8041.852500000001,Brand Awareness - BRA_004,1206,103
+BRA_004,Brand Awareness,Facebook Ads,2025-06-10,2026-06-07,6393.0575,Brand Awareness - BRA_004,958,104
+BRA_004,Brand Awareness,Influencer Marketing,2025-01-10,2026-02-05,2438.715,Brand Awareness - BRA_004,365,105
+BRA_004,Brand Awareness,Instagram Ads,2025-01-17,2026-06-08,6340.242499999999,Brand Awareness - BRA_004,951,106
+BRA_004,Brand Awareness,Mobile App,2025-01-09,2026-06-07,8721.29,Brand Awareness - BRA_004,1308,107
+BRA_004,Brand Awareness,Organic Search,2025-01-27,2026-06-13,11896.2575,Brand Awareness - BRA_004,1784,108
+BRA_004,Brand Awareness,Paid Search,2025-02-14,2026-02-08,6593.55,Brand Awareness - BRA_004,989,109
+BRA_004,Brand Awareness,Referral Program,2025-02-15,2026-06-03,895.3,Brand Awareness - BRA_004,134,110
+BRA_004,Brand Awareness,TikTok Ads,2025-01-06,2026-02-08,6002.93,Brand Awareness - BRA_004,900,111
+BRA_004,Brand Awareness,Website (Direct),2025-01-05,2026-06-14,17250.62,Brand Awareness - BRA_004,2587,112
+BRA_004,Brand Awareness,WhatsApp Campaign,2025-06-01,2025-06-01,149.9,Brand Awareness - BRA_004,22,114
+BRA_004,Brand Awareness,YouTube Ads,2026-06-02,2026-06-02,209.85,Brand Awareness - BRA_004,31,113
+BRA_005,Brand Awareness,Affiliate Marketing,2025-08-01,2025-08-29,1012.45,Brand Awareness - BRA_005,151,101
+BRA_005,Brand Awareness,Amazon Marketplace,2025-06-02,2026-02-20,2333.42,Brand Awareness - BRA_005,350,102
+BRA_005,Brand Awareness,Email Marketing,2025-01-08,2026-06-14,8150.465,Brand Awareness - BRA_005,1222,103
+BRA_005,Brand Awareness,Facebook Ads,2025-02-05,2026-06-15,4135.13,Brand Awareness - BRA_005,620,104
+BRA_005,Brand Awareness,Influencer Marketing,2025-01-15,2026-06-13,3347.4700000000003,Brand Awareness - BRA_005,502,105
+BRA_005,Brand Awareness,Instagram Ads,2025-01-11,2026-01-11,6390.9425,Brand Awareness - BRA_005,958,106
+BRA_005,Brand Awareness,Mobile App,2025-01-20,2026-02-23,4505.34,Brand Awareness - BRA_005,675,107
+BRA_005,Brand Awareness,Organic Search,2025-01-06,2026-06-15,9757.1,Brand Awareness - BRA_005,1463,108
+BRA_005,Brand Awareness,Paid Search,2025-02-14,2026-02-23,11156.335000000001,Brand Awareness - BRA_005,1673,109
+BRA_005,Brand Awareness,Referral Program,2025-06-03,2025-07-04,554.115,Brand Awareness - BRA_005,83,110
+BRA_005,Brand Awareness,TikTok Ads,2025-01-07,2026-06-03,3343.18,Brand Awareness - BRA_005,501,111
+BRA_005,Brand Awareness,Website (Direct),2025-01-01,2026-06-14,10967.789999999999,Brand Awareness - BRA_005,1645,112
+BRA_005,Brand Awareness,WhatsApp Campaign,2026-06-12,2026-06-12,79.89999999999999,Brand Awareness - BRA_005,11,114
+BRA_005,Brand Awareness,YouTube Ads,2025-07-10,2026-06-03,1219.4,Brand Awareness - BRA_005,182,113
+BRA_006,Brand Awareness,Affiliate Marketing,2025-01-05,2026-02-04,2266.01,Brand Awareness - BRA_006,339,101
+BRA_006,Brand Awareness,Amazon Marketplace,2025-07-23,2025-08-31,2068.945,Brand Awareness - BRA_006,310,102
+BRA_006,Brand Awareness,Email Marketing,2025-01-04,2026-06-10,9518.48,Brand Awareness - BRA_006,1427,103
+BRA_006,Brand Awareness,Facebook Ads,2025-01-24,2026-06-15,8085.215,Brand Awareness - BRA_006,1212,104
+BRA_006,Brand Awareness,Influencer Marketing,2025-01-01,2026-01-01,2498.75,Brand Awareness - BRA_006,374,105
+BRA_006,Brand Awareness,Instagram Ads,2025-01-24,2026-06-15,5104.219999999999,Brand Awareness - BRA_006,765,106
+BRA_006,Brand Awareness,Mobile App,2025-01-15,2026-06-07,12853.210000000001,Brand Awareness - BRA_006,1927,107
+BRA_006,Brand Awareness,Organic Search,2025-01-11,2026-06-15,11858.635,Brand Awareness - BRA_006,1778,108
+BRA_006,Brand Awareness,Paid Search,2025-01-08,2026-02-18,11366.850000000002,Brand Awareness - BRA_006,1705,109
+BRA_006,Brand Awareness,Referral Program,2025-01-13,2026-01-02,569.6200000000001,Brand Awareness - BRA_006,85,110
+BRA_006,Brand Awareness,TikTok Ads,2025-01-23,2026-02-13,3350.2200000000003,Brand Awareness - BRA_006,502,111
+BRA_006,Brand Awareness,Website (Direct),2025-01-27,2026-06-05,10798.032500000001,Brand Awareness - BRA_006,1619,112
+BRA_006,Brand Awareness,WhatsApp Campaign,2026-02-14,2026-02-14,149.75,Brand Awareness - BRA_006,22,114
+BRA_006,Brand Awareness,YouTube Ads,2025-02-06,2026-01-23,358.80000000000007,Brand Awareness - BRA_006,53,113
+BRA_007,Brand Awareness,Affiliate Marketing,2025-02-19,2026-01-31,947.4300000000001,Brand Awareness - BRA_007,142,101
+BRA_007,Brand Awareness,Amazon Marketplace,2025-01-08,2025-06-11,445.68,Brand Awareness - BRA_007,66,102
+BRA_007,Brand Awareness,Email Marketing,2025-01-06,2026-06-12,6046.4875,Brand Awareness - BRA_007,906,103
+BRA_007,Brand Awareness,Facebook Ads,2025-01-29,2026-06-06,2894.625,Brand Awareness - BRA_007,434,104
+BRA_007,Brand Awareness,Influencer Marketing,2025-02-28,2026-01-26,4767.7,Brand Awareness - BRA_007,715,105
+BRA_007,Brand Awareness,Instagram Ads,2025-06-16,2026-06-10,8202.39,Brand Awareness - BRA_007,1230,106
+BRA_007,Brand Awareness,Mobile App,2025-02-28,2026-06-15,6757.745,Brand Awareness - BRA_007,1013,107
+BRA_007,Brand Awareness,Organic Search,2025-01-18,2026-06-15,8613.595000000001,Brand Awareness - BRA_007,1292,108
+BRA_007,Brand Awareness,Paid Search,2025-01-01,2026-06-12,9424.425,Brand Awareness - BRA_007,1413,109
+BRA_007,Brand Awareness,Referral Program,2025-02-15,2026-02-20,1768.735,Brand Awareness - BRA_007,265,110
+BRA_007,Brand Awareness,TikTok Ads,2025-06-04,2025-08-03,2436.38,Brand Awareness - BRA_007,365,111
+BRA_007,Brand Awareness,Website (Direct),2025-01-07,2026-06-04,5967.345,Brand Awareness - BRA_007,895,112
+BRA_007,Brand Awareness,WhatsApp Campaign,2025-06-02,2026-02-20,416.2049999999999,Brand Awareness - BRA_007,62,114
+BRA_007,Brand Awareness,YouTube Ads,2025-08-03,2026-01-08,463.43249999999995,Brand Awareness - BRA_007,69,113
+BRA_008,Brand Awareness,Affiliate Marketing,2025-01-20,2026-06-05,445.63,Brand Awareness - BRA_008,66,101
+BRA_008,Brand Awareness,Amazon Marketplace,2025-07-28,2026-06-04,1986.3300000000002,Brand Awareness - BRA_008,297,102
+BRA_008,Brand Awareness,Email Marketing,2025-01-28,2026-06-10,7694.150000000001,Brand Awareness - BRA_008,1154,103
+BRA_008,Brand Awareness,Facebook Ads,2025-01-22,2026-02-15,6530.5199999999995,Brand Awareness - BRA_008,979,104
+BRA_008,Brand Awareness,Influencer Marketing,2025-01-16,2026-02-26,2919.85,Brand Awareness - BRA_008,437,105
+BRA_008,Brand Awareness,Instagram Ads,2025-02-06,2026-02-19,5343.485,Brand Awareness - BRA_008,801,106
+BRA_008,Brand Awareness,Mobile App,2025-01-09,2026-06-10,7155.455,Brand Awareness - BRA_008,1073,107
+BRA_008,Brand Awareness,Organic Search,2025-01-19,2026-06-08,7041.870000000001,Brand Awareness - BRA_008,1056,108
+BRA_008,Brand Awareness,Paid Search,2025-01-01,2026-06-14,11967.865,Brand Awareness - BRA_008,1795,109
+BRA_008,Brand Awareness,Referral Program,2026-01-22,2026-02-07,654.5450000000001,Brand Awareness - BRA_008,98,110
+BRA_008,Brand Awareness,TikTok Ads,2025-02-20,2026-06-03,1918.1950000000002,Brand Awareness - BRA_008,287,111
+BRA_008,Brand Awareness,Website (Direct),2025-01-27,2026-06-14,9720.994999999999,Brand Awareness - BRA_008,1458,112
+BRA_008,Brand Awareness,WhatsApp Campaign,2025-01-09,2026-02-10,1037.6599999999999,Brand Awareness - BRA_008,155,114
+BRA_008,Brand Awareness,YouTube Ads,2025-06-13,2026-01-03,734.6,Brand Awareness - BRA_008,110,113
+BRA_009,Brand Awareness,Affiliate Marketing,2025-06-11,2026-06-01,4517.45,Brand Awareness - BRA_009,677,101
+BRA_009,Brand Awareness,Amazon Marketplace,2025-02-02,2025-08-24,3444.11,Brand Awareness - BRA_009,516,102
+BRA_009,Brand Awareness,Email Marketing,2025-02-01,2026-02-24,4931.59,Brand Awareness - BRA_009,739,103
+BRA_009,Brand Awareness,Facebook Ads,2025-01-05,2026-06-04,4701.295,Brand Awareness - BRA_009,705,104
+BRA_009,Brand Awareness,Influencer Marketing,2025-01-19,2026-01-23,3487.955,Brand Awareness - BRA_009,523,105
+BRA_009,Brand Awareness,Instagram Ads,2025-01-09,2026-06-08,2351.215,Brand Awareness - BRA_009,352,106
+BRA_009,Brand Awareness,Mobile App,2025-01-02,2026-02-14,6601.410000000001,Brand Awareness - BRA_009,990,107
+BRA_009,Brand Awareness,Organic Search,2025-01-19,2026-02-19,7094.685,Brand Awareness - BRA_009,1064,108
+BRA_009,Brand Awareness,Paid Search,2025-01-12,2026-06-10,8965.386,Brand Awareness - BRA_009,1344,109
+BRA_009,Brand Awareness,Referral Program,2025-06-12,2025-06-26,719.76,Brand Awareness - BRA_009,107,110
+BRA_009,Brand Awareness,TikTok Ads,2025-01-16,2026-02-16,6863.665,Brand Awareness - BRA_009,1029,111
+BRA_009,Brand Awareness,Website (Direct),2025-02-05,2026-06-08,9561.025000000001,Brand Awareness - BRA_009,1434,112
+BRA_009,Brand Awareness,WhatsApp Campaign,2025-07-09,2025-07-09,194.85,Brand Awareness - BRA_009,29,114
+BRA_009,Brand Awareness,YouTube Ads,2025-02-07,2025-02-07,99.96,Brand Awareness - BRA_009,14,113
+BRA_010,Brand Awareness,Affiliate Marketing,2025-01-11,2026-06-08,2014.8049999999998,Brand Awareness - BRA_010,302,101
+BRA_010,Brand Awareness,Amazon Marketplace,2025-01-19,2026-02-10,6686.98,Brand Awareness - BRA_010,1003,102
+BRA_010,Brand Awareness,Email Marketing,2025-01-09,2026-06-08,3192.37,Brand Awareness - BRA_010,478,103
+BRA_010,Brand Awareness,Facebook Ads,2025-01-08,2026-02-24,5910.92,Brand Awareness - BRA_010,886,104
+BRA_010,Brand Awareness,Influencer Marketing,2025-01-24,2026-01-22,3148.75,Brand Awareness - BRA_010,472,105
+BRA_010,Brand Awareness,Instagram Ads,2025-01-02,2025-08-17,4868.57,Brand Awareness - BRA_010,730,106
+BRA_010,Brand Awareness,Mobile App,2025-01-09,2026-06-09,5734.925,Brand Awareness - BRA_010,860,107
+BRA_010,Brand Awareness,Organic Search,2025-01-13,2026-02-06,5139.51,Brand Awareness - BRA_010,770,108
+BRA_010,Brand Awareness,Paid Search,2025-01-10,2026-02-16,12660.665,Brand Awareness - BRA_010,1899,109
+BRA_010,Brand Awareness,Referral Program,2025-06-14,2025-08-18,1084.55,Brand Awareness - BRA_010,162,110
+BRA_010,Brand Awareness,TikTok Ads,2025-01-03,2026-02-09,6166.8575,Brand Awareness - BRA_010,925,111
+BRA_010,Brand Awareness,Website (Direct),2025-01-13,2026-06-12,18823.334000000003,Brand Awareness - BRA_010,2823,112
+BRA_010,Brand Awareness,WhatsApp Campaign,2026-06-09,2026-06-09,599.6,Brand Awareness - BRA_010,89,114
+BRA_010,Brand Awareness,YouTube Ads,2026-02-18,2026-06-10,393.54,Brand Awareness - BRA_010,59,113
+CON_001,Conversion,Affiliate Marketing,2025-04-08,2026-05-31,4095.84,Conversion - CON_001,614,101
+CON_001,Conversion,Amazon Marketplace,2026-04-22,2026-05-14,3678.385,Conversion - CON_001,551,102
+CON_001,Conversion,Email Marketing,2025-04-15,2026-05-30,7166.505,Conversion - CON_001,1074,103
+CON_001,Conversion,Facebook Ads,2025-04-11,2026-05-28,4816.849999999999,Conversion - CON_001,722,104
+CON_001,Conversion,Influencer Marketing,2025-04-03,2026-05-26,7478.15,Conversion - CON_001,1121,105
+CON_001,Conversion,Instagram Ads,2025-04-12,2026-05-30,5603.79,Conversion - CON_001,840,106
+CON_001,Conversion,Mobile App,2025-04-03,2026-05-31,14149.460000000001,Conversion - CON_001,2122,107
+CON_001,Conversion,Organic Search,2025-04-06,2026-05-28,13659.720000000001,Conversion - CON_001,2048,108
+CON_001,Conversion,Paid Search,2025-04-01,2026-05-28,22665.170000000002,Conversion - CON_001,3399,109
+CON_001,Conversion,Referral Program,2025-04-18,2026-05-16,2101.465,Conversion - CON_001,315,110
+CON_001,Conversion,TikTok Ads,2025-04-12,2026-05-30,7430.355,Conversion - CON_001,1114,111
+CON_001,Conversion,Website (Direct),2025-04-09,2026-05-29,20538.5425,Conversion - CON_001,3080,112
+CON_001,Conversion,WhatsApp Campaign,2025-10-16,2026-04-14,601.685,Conversion - CON_001,90,114
+CON_001,Conversion,YouTube Ads,2025-04-14,2026-05-10,2243.34,Conversion - CON_001,336,113
+CON_002,Conversion,Affiliate Marketing,2025-04-02,2026-04-02,3036.17,Conversion - CON_002,455,101
+CON_002,Conversion,Amazon Marketplace,2025-05-01,2026-05-25,2669.585,Conversion - CON_002,400,102
+CON_002,Conversion,Email Marketing,2025-04-01,2026-05-19,5664.72,Conversion - CON_002,849,103
+CON_002,Conversion,Facebook Ads,2025-04-06,2026-05-12,11643.215,Conversion - CON_002,1746,104
+CON_002,Conversion,Influencer Marketing,2025-04-26,2026-05-28,5334.97,Conversion - CON_002,800,105
+CON_002,Conversion,Instagram Ads,2025-04-03,2026-05-29,7086.7425,Conversion - CON_002,1063,106
+CON_002,Conversion,Mobile App,2025-04-04,2026-05-26,4890.25,Conversion - CON_002,733,107
+CON_002,Conversion,Organic Search,2025-04-02,2026-05-31,14080.535,Conversion - CON_002,2112,108
+CON_002,Conversion,Paid Search,2025-04-02,2026-05-31,20595.052,Conversion - CON_002,3089,109
+CON_002,Conversion,Referral Program,2025-04-09,2026-05-26,3661.8,Conversion - CON_002,549,110
+CON_002,Conversion,TikTok Ads,2025-04-11,2026-05-27,6635.1,Conversion - CON_002,995,111
+CON_002,Conversion,Website (Direct),2025-04-01,2026-05-30,20142.762,Conversion - CON_002,3021,112
+CON_002,Conversion,WhatsApp Campaign,2025-04-13,2025-04-13,299.85,Conversion - CON_002,44,114
+CON_002,Conversion,YouTube Ads,2025-04-26,2026-05-05,735.87,Conversion - CON_002,110,113
+CON_003,Conversion,Affiliate Marketing,2025-04-01,2026-04-28,2189.34,Conversion - CON_003,328,101
+CON_003,Conversion,Amazon Marketplace,2025-04-03,2026-05-04,1764.25,Conversion - CON_003,264,102
+CON_003,Conversion,Email Marketing,2025-04-01,2026-05-29,8646.0,Conversion - CON_003,1296,103
+CON_003,Conversion,Facebook Ads,2025-04-08,2026-05-29,12870.310000000001,Conversion - CON_003,1930,104
+CON_003,Conversion,Influencer Marketing,2025-04-07,2026-05-16,2117.65,Conversion - CON_003,317,105
+CON_003,Conversion,Instagram Ads,2025-04-05,2026-05-27,6949.56,Conversion - CON_003,1042,106
+CON_003,Conversion,Mobile App,2025-04-08,2026-05-28,8905.4225,Conversion - CON_003,1335,107
+CON_003,Conversion,Organic Search,2025-04-02,2026-05-29,8702.89,Conversion - CON_003,1305,108
+CON_003,Conversion,Paid Search,2025-04-02,2026-05-31,30667.88,Conversion - CON_003,4600,109
+CON_003,Conversion,Referral Program,2025-05-09,2026-04-29,3130.1,Conversion - CON_003,469,110
+CON_003,Conversion,TikTok Ads,2025-04-07,2026-05-31,8642.655,Conversion - CON_003,1296,111
+CON_003,Conversion,Website (Direct),2025-04-01,2026-05-26,20791.245000000003,Conversion - CON_003,3118,112
+CON_003,Conversion,WhatsApp Campaign,2025-05-26,2026-04-02,1956.3999999999999,Conversion - CON_003,293,114
+CON_003,Conversion,YouTube Ads,2025-05-09,2025-05-09,431.4000000000001,Conversion - CON_003,64,113
+CON_004,Conversion,Affiliate Marketing,2025-04-13,2026-05-31,1256.915,Conversion - CON_004,188,101
+CON_004,Conversion,Amazon Marketplace,2025-04-06,2026-05-19,3961.295,Conversion - CON_004,594,102
+CON_004,Conversion,Email Marketing,2025-04-28,2026-05-16,6018.705000000001,Conversion - CON_004,902,103
+CON_004,Conversion,Facebook Ads,2025-04-01,2026-05-23,14812.52,Conversion - CON_004,2221,104
+CON_004,Conversion,Influencer Marketing,2025-04-12,2026-05-31,6146.025,Conversion - CON_004,921,105
+CON_004,Conversion,Instagram Ads,2025-04-06,2026-05-29,14660.050000000001,Conversion - CON_004,2199,106
+CON_004,Conversion,Mobile App,2025-04-02,2026-05-29,17545.22,Conversion - CON_004,2631,107
+CON_004,Conversion,Organic Search,2025-04-01,2026-05-28,25610.695,Conversion - CON_004,3841,108
+CON_004,Conversion,Paid Search,2025-04-01,2026-05-27,13575.595,Conversion - CON_004,2036,109
+CON_004,Conversion,Referral Program,2025-05-15,2026-05-23,1341.885,Conversion - CON_004,201,110
+CON_004,Conversion,TikTok Ads,2025-04-03,2026-05-26,6294.13,Conversion - CON_004,944,111
+CON_004,Conversion,Website (Direct),2025-04-06,2026-05-28,14175.82,Conversion - CON_004,2126,112
+CON_004,Conversion,WhatsApp Campaign,2025-05-11,2025-05-11,559.9200000000001,Conversion - CON_004,83,114
+CON_004,Conversion,YouTube Ads,2025-05-13,2025-05-26,1099.9875000000002,Conversion - CON_004,164,113
+CON_005,Conversion,Affiliate Marketing,2025-04-15,2026-05-06,2236.96,Conversion - CON_005,335,101
+CON_005,Conversion,Amazon Marketplace,2025-05-05,2026-05-12,2612.29,Conversion - CON_005,391,102
+CON_005,Conversion,Email Marketing,2025-04-08,2026-05-31,13557.59,Conversion - CON_005,2033,103
+CON_005,Conversion,Facebook Ads,2025-04-04,2026-05-16,5052.330000000001,Conversion - CON_005,757,104
+CON_005,Conversion,Influencer Marketing,2025-04-17,2026-05-16,5043.675,Conversion - CON_005,756,105
+CON_005,Conversion,Instagram Ads,2025-04-10,2026-05-25,7975.935,Conversion - CON_005,1196,106
+CON_005,Conversion,Mobile App,2025-04-23,2026-05-26,9406.64,Conversion - CON_005,1410,107
+CON_005,Conversion,Organic Search,2025-04-14,2026-05-31,22855.88,Conversion - CON_005,3428,108
+CON_005,Conversion,Paid Search,2025-04-14,2026-05-30,18904.2425,Conversion - CON_005,2835,109
+CON_005,Conversion,Referral Program,2025-04-10,2026-05-19,7277.38,Conversion - CON_005,1091,110
+CON_005,Conversion,TikTok Ads,2025-04-14,2026-05-22,7783.205,Conversion - CON_005,1167,111
+CON_005,Conversion,Website (Direct),2025-04-14,2026-05-30,18304.66,Conversion - CON_005,2745,112
+CON_005,Conversion,WhatsApp Campaign,2025-04-19,2026-04-27,689.88,Conversion - CON_005,103,114
+CON_005,Conversion,YouTube Ads,2026-05-08,2026-05-08,499.75,Conversion - CON_005,74,113
+CON_006,Conversion,Affiliate Marketing,2025-04-17,2026-05-09,3001.9500000000007,Conversion - CON_006,450,101
+CON_006,Conversion,Amazon Marketplace,2025-04-03,2026-05-31,3409.05,Conversion - CON_006,511,102
+CON_006,Conversion,Email Marketing,2025-04-03,2026-05-28,9837.739,Conversion - CON_006,1475,103
+CON_006,Conversion,Facebook Ads,2025-04-12,2026-05-24,7822.055,Conversion - CON_006,1173,104
+CON_006,Conversion,Influencer Marketing,2025-04-02,2026-05-17,5026.460000000001,Conversion - CON_006,753,105
+CON_006,Conversion,Instagram Ads,2025-04-01,2026-05-28,8571.565,Conversion - CON_006,1285,106
+CON_006,Conversion,Mobile App,2025-04-01,2026-05-27,11113.230000000001,Conversion - CON_006,1666,107
+CON_006,Conversion,Organic Search,2025-04-14,2026-05-24,21801.813,Conversion - CON_006,3270,108
+CON_006,Conversion,Paid Search,2025-04-01,2026-05-30,27059.0775,Conversion - CON_006,4058,109
+CON_006,Conversion,Referral Program,2025-05-21,2026-05-17,1549.16,Conversion - CON_006,232,110
+CON_006,Conversion,TikTok Ads,2025-04-11,2026-05-27,17231.500000000004,Conversion - CON_006,2584,111
+CON_006,Conversion,Website (Direct),2025-04-01,2026-05-29,13896.945,Conversion - CON_006,2084,112
+CON_006,Conversion,WhatsApp Campaign,2025-05-28,2026-05-12,1209.6100000000001,Conversion - CON_006,181,114
+CON_006,Conversion,YouTube Ads,2025-10-02,2026-05-25,930.25,Conversion - CON_006,139,113
+CON_007,Conversion,Affiliate Marketing,2025-04-04,2026-05-14,2461.5899999999997,Conversion - CON_007,369,101
+CON_007,Conversion,Amazon Marketplace,2025-04-05,2026-05-08,4287.6849999999995,Conversion - CON_007,643,102
+CON_007,Conversion,Email Marketing,2025-04-11,2026-05-22,13217.655,Conversion - CON_007,1982,103
+CON_007,Conversion,Facebook Ads,2025-04-09,2026-05-18,13602.9675,Conversion - CON_007,2040,104
+CON_007,Conversion,Influencer Marketing,2025-04-09,2026-05-23,3411.8199999999997,Conversion - CON_007,511,105
+CON_007,Conversion,Instagram Ads,2025-04-05,2026-05-27,9844.135,Conversion - CON_007,1476,106
+CON_007,Conversion,Mobile App,2025-04-13,2026-05-28,12475.47,Conversion - CON_007,1871,107
+CON_007,Conversion,Organic Search,2025-04-04,2026-05-30,12972.480000000001,Conversion - CON_007,1945,108
+CON_007,Conversion,Paid Search,2025-04-04,2026-05-30,24622.498,Conversion - CON_007,3693,109
+CON_007,Conversion,Referral Program,2026-04-06,2026-05-24,1234.4,Conversion - CON_007,185,110
+CON_007,Conversion,TikTok Ads,2025-04-16,2026-05-25,5975.33,Conversion - CON_007,896,111
+CON_007,Conversion,Website (Direct),2025-04-06,2026-05-31,16891.595,Conversion - CON_007,2533,112
+CON_007,Conversion,WhatsApp Campaign,2026-04-04,2026-04-04,874.6499999999999,Conversion - CON_007,131,114
+CON_007,Conversion,YouTube Ads,2025-05-14,2026-05-05,1479.49,Conversion - CON_007,221,113
+CON_008,Conversion,Affiliate Marketing,2025-04-03,2026-05-26,3497.0750000000003,Conversion - CON_008,524,101
+CON_008,Conversion,Amazon Marketplace,2025-04-07,2026-05-20,6190.49,Conversion - CON_008,928,102
+CON_008,Conversion,Email Marketing,2025-04-15,2026-05-22,10932.35,Conversion - CON_008,1639,103
+CON_008,Conversion,Facebook Ads,2025-04-05,2026-05-24,14851.86,Conversion - CON_008,2227,104
+CON_008,Conversion,Influencer Marketing,2025-04-27,2026-05-29,6856.030000000001,Conversion - CON_008,1028,105
+CON_008,Conversion,Instagram Ads,2025-04-05,2026-05-24,10477.03,Conversion - CON_008,1571,106
+CON_008,Conversion,Mobile App,2025-04-11,2026-05-20,11644.330000000002,Conversion - CON_008,1746,107
+CON_008,Conversion,Organic Search,2025-04-01,2026-05-25,25837.6125,Conversion - CON_008,3875,108
+CON_008,Conversion,Paid Search,2025-04-01,2026-05-30,14239.560000000001,Conversion - CON_008,2135,109
+CON_008,Conversion,Referral Program,2025-04-09,2026-05-02,5269.865,Conversion - CON_008,790,110
+CON_008,Conversion,TikTok Ads,2025-04-03,2026-05-16,7107.13,Conversion - CON_008,1066,111
+CON_008,Conversion,Website (Direct),2025-04-03,2026-05-25,20556.65,Conversion - CON_008,3083,112
+CON_008,Conversion,WhatsApp Campaign,2025-05-25,2025-10-31,1981.1100000000001,Conversion - CON_008,297,114
+CON_008,Conversion,YouTube Ads,2026-05-07,2026-05-24,977.2,Conversion - CON_008,146,113
+CON_009,Conversion,Affiliate Marketing,2025-04-25,2025-10-22,2676.7300000000005,Conversion - CON_009,401,101
+CON_009,Conversion,Amazon Marketplace,2025-05-16,2026-05-29,3446.3900000000003,Conversion - CON_009,516,102
+CON_009,Conversion,Email Marketing,2025-04-14,2026-05-23,7634.31,Conversion - CON_009,1145,103
+CON_009,Conversion,Facebook Ads,2025-04-01,2026-05-29,8109.0975,Conversion - CON_009,1216,104
+CON_009,Conversion,Influencer Marketing,2025-04-16,2026-05-25,6774.224999999999,Conversion - CON_009,1016,105
+CON_009,Conversion,Instagram Ads,2025-04-01,2026-05-31,8859.125,Conversion - CON_009,1328,106
+CON_009,Conversion,Mobile App,2025-04-05,2026-05-30,10342.8475,Conversion - CON_009,1551,107
+CON_009,Conversion,Organic Search,2025-04-01,2026-05-28,18801.115,Conversion - CON_009,2820,108
+CON_009,Conversion,Paid Search,2025-04-02,2026-05-29,21019.41,Conversion - CON_009,3152,109
+CON_009,Conversion,Referral Program,2025-04-10,2026-05-13,2586.17,Conversion - CON_009,387,110
+CON_009,Conversion,TikTok Ads,2025-04-17,2026-05-28,7977.060000000001,Conversion - CON_009,1196,111
+CON_009,Conversion,Website (Direct),2025-04-03,2026-05-30,16088.035000000002,Conversion - CON_009,2413,112
+CON_009,Conversion,WhatsApp Campaign,2025-04-08,2026-05-03,2278.9500000000003,Conversion - CON_009,341,114
+CON_009,Conversion,YouTube Ads,2025-04-02,2026-04-05,1571.69,Conversion - CON_009,235,113
+CON_010,Conversion,Affiliate Marketing,2025-04-18,2026-05-24,2488.97,Conversion - CON_010,373,101
+CON_010,Conversion,Amazon Marketplace,2025-04-14,2026-05-31,5601.67,Conversion - CON_010,840,102
+CON_010,Conversion,Email Marketing,2025-04-07,2026-05-30,6283.97,Conversion - CON_010,942,103
+CON_010,Conversion,Facebook Ads,2025-04-02,2026-05-11,10811.560000000001,Conversion - CON_010,1621,104
+CON_010,Conversion,Influencer Marketing,2025-04-18,2026-05-09,4961.555,Conversion - CON_010,744,105
+CON_010,Conversion,Instagram Ads,2025-04-02,2026-05-31,10802.24,Conversion - CON_010,1620,106
+CON_010,Conversion,Mobile App,2025-04-23,2026-05-11,5935.765,Conversion - CON_010,890,107
+CON_010,Conversion,Organic Search,2025-04-04,2026-05-31,13339.529999999999,Conversion - CON_010,2000,108
+CON_010,Conversion,Paid Search,2025-04-01,2026-05-25,19477.8725,Conversion - CON_010,2921,109
+CON_010,Conversion,Referral Program,2025-04-05,2026-04-17,5465.025,Conversion - CON_010,819,110
+CON_010,Conversion,TikTok Ads,2025-04-01,2026-05-30,7445.79,Conversion - CON_010,1116,111
+CON_010,Conversion,Website (Direct),2025-04-06,2026-05-30,17465.095,Conversion - CON_010,2619,112
+CON_010,Conversion,YouTube Ads,2025-10-19,2026-04-13,4017.7299999999996,Conversion - CON_010,602,113
+FLA_001,Flash Sale,Affiliate Marketing,2025-11-18,2025-12-09,3041.6400000000003,Flash Sale - FLA_001,456,101
+FLA_001,Flash Sale,Amazon Marketplace,2025-11-02,2025-12-23,3827.6050000000005,Flash Sale - FLA_001,574,102
+FLA_001,Flash Sale,Email Marketing,2025-11-11,2025-12-10,2127.4,Flash Sale - FLA_001,319,103
+FLA_001,Flash Sale,Facebook Ads,2025-11-03,2025-12-15,1326.2200000000003,Flash Sale - FLA_001,198,104
+FLA_001,Flash Sale,Influencer Marketing,2025-11-13,2025-12-03,1937.22,Flash Sale - FLA_001,290,105
+FLA_001,Flash Sale,Instagram Ads,2025-11-02,2025-12-26,5765.285,Flash Sale - FLA_001,864,106
+FLA_001,Flash Sale,Mobile App,2025-11-02,2025-12-31,6935.28,Flash Sale - FLA_001,1040,107
+FLA_001,Flash Sale,Organic Search,2025-11-06,2025-12-30,5456.16,Flash Sale - FLA_001,818,108
+FLA_001,Flash Sale,Paid Search,2025-11-01,2025-12-29,6765.4800000000005,Flash Sale - FLA_001,1014,109
+FLA_001,Flash Sale,Referral Program,2025-12-13,2025-12-13,103.84,Flash Sale - FLA_001,15,110
+FLA_001,Flash Sale,TikTok Ads,2025-11-10,2025-12-30,2300.1925,Flash Sale - FLA_001,345,111
+FLA_001,Flash Sale,Website (Direct),2025-11-10,2025-12-31,2388.44,Flash Sale - FLA_001,358,112
+FLA_001,Flash Sale,WhatsApp Campaign,2025-11-15,2025-11-15,119.96,Flash Sale - FLA_001,17,114
+FLA_002,Flash Sale,Affiliate Marketing,2025-11-04,2025-12-11,2134.35,Flash Sale - FLA_002,320,101
+FLA_002,Flash Sale,Amazon Marketplace,2025-11-07,2025-12-16,1931.25,Flash Sale - FLA_002,289,102
+FLA_002,Flash Sale,Email Marketing,2025-11-04,2025-12-20,1840.9,Flash Sale - FLA_002,276,103
+FLA_002,Flash Sale,Facebook Ads,2025-11-08,2025-12-29,4107.0199999999995,Flash Sale - FLA_002,616,104
+FLA_002,Flash Sale,Influencer Marketing,2025-11-06,2025-12-20,2722.5875,Flash Sale - FLA_002,408,105
+FLA_002,Flash Sale,Instagram Ads,2025-11-03,2025-12-24,3229.84,Flash Sale - FLA_002,484,106
+FLA_002,Flash Sale,Mobile App,2025-11-04,2025-12-29,2521.0400000000004,Flash Sale - FLA_002,378,107
+FLA_002,Flash Sale,Organic Search,2025-11-05,2025-12-27,3355.06,Flash Sale - FLA_002,503,108
+FLA_002,Flash Sale,Paid Search,2025-11-03,2025-12-29,5290.64,Flash Sale - FLA_002,793,109
+FLA_002,Flash Sale,Referral Program,2025-11-11,2025-12-28,1298.0500000000002,Flash Sale - FLA_002,194,110
+FLA_002,Flash Sale,TikTok Ads,2025-11-20,2025-12-30,687.255,Flash Sale - FLA_002,103,111
+FLA_002,Flash Sale,Website (Direct),2025-11-01,2025-12-21,868.1500000000001,Flash Sale - FLA_002,130,112
+FLA_002,Flash Sale,WhatsApp Campaign,2025-11-06,2025-12-29,409.19999999999993,Flash Sale - FLA_002,61,114
+FLA_003,Flash Sale,Amazon Marketplace,2025-11-04,2025-12-17,2554.04,Flash Sale - FLA_003,383,102
+FLA_003,Flash Sale,Email Marketing,2025-12-03,2025-12-16,669.74,Flash Sale - FLA_003,100,103
+FLA_003,Flash Sale,Facebook Ads,2025-11-01,2025-12-28,4678.435,Flash Sale - FLA_003,701,104
+FLA_003,Flash Sale,Influencer Marketing,2025-12-02,2025-12-14,1864.3449999999998,Flash Sale - FLA_003,279,105
+FLA_003,Flash Sale,Instagram Ads,2025-11-15,2025-12-24,756.4300000000001,Flash Sale - FLA_003,113,106
+FLA_003,Flash Sale,Mobile App,2025-11-06,2025-12-28,4453.04,Flash Sale - FLA_003,667,107
+FLA_003,Flash Sale,Organic Search,2025-11-03,2025-12-31,5452.945000000001,Flash Sale - FLA_003,817,108
+FLA_003,Flash Sale,Paid Search,2025-11-06,2025-12-28,13775.015000000001,Flash Sale - FLA_003,2066,109
+FLA_003,Flash Sale,Referral Program,2025-11-20,2025-12-28,4114.63,Flash Sale - FLA_003,617,110
+FLA_003,Flash Sale,TikTok Ads,2025-11-01,2025-12-28,4455.15,Flash Sale - FLA_003,668,111
+FLA_003,Flash Sale,Website (Direct),2025-11-08,2025-12-31,10044.445,Flash Sale - FLA_003,1506,112
+FLA_003,Flash Sale,WhatsApp Campaign,2025-11-04,2025-11-04,899.0,Flash Sale - FLA_003,134,114
+FLA_003,Flash Sale,YouTube Ads,2025-12-18,2025-12-18,314.7,Flash Sale - FLA_003,47,113
+FLA_004,Flash Sale,Affiliate Marketing,2025-11-07,2025-11-20,740.1800000000001,Flash Sale - FLA_004,111,101
+FLA_004,Flash Sale,Amazon Marketplace,2025-11-16,2025-11-16,260.0,Flash Sale - FLA_004,39,102
+FLA_004,Flash Sale,Email Marketing,2025-11-19,2025-12-30,851.6700000000001,Flash Sale - FLA_004,127,103
+FLA_004,Flash Sale,Facebook Ads,2025-11-06,2025-12-29,3343.13,Flash Sale - FLA_004,501,104
+FLA_004,Flash Sale,Influencer Marketing,2025-11-12,2025-12-31,6036.635,Flash Sale - FLA_004,905,105
+FLA_004,Flash Sale,Instagram Ads,2025-11-19,2025-12-27,4679.66,Flash Sale - FLA_004,701,106
+FLA_004,Flash Sale,Mobile App,2025-11-08,2025-12-29,9320.699999999999,Flash Sale - FLA_004,1398,107
+FLA_004,Flash Sale,Organic Search,2025-11-04,2025-12-29,5443.59,Flash Sale - FLA_004,816,108
+FLA_004,Flash Sale,Paid Search,2025-11-08,2025-12-31,4983.31,Flash Sale - FLA_004,747,109
+FLA_004,Flash Sale,Referral Program,2025-12-03,2025-12-03,287.88,Flash Sale - FLA_004,43,110
+FLA_004,Flash Sale,TikTok Ads,2025-11-06,2025-12-29,4271.61,Flash Sale - FLA_004,640,111
+FLA_004,Flash Sale,Website (Direct),2025-11-09,2025-12-22,3552.26,Flash Sale - FLA_004,532,112
+FLA_004,Flash Sale,WhatsApp Campaign,2025-11-14,2025-11-27,875.2,Flash Sale - FLA_004,131,114
+FLA_004,Flash Sale,YouTube Ads,2025-12-29,2025-12-29,59.900000000000006,Flash Sale - FLA_004,8,113
+FLA_005,Flash Sale,Affiliate Marketing,2025-11-09,2025-12-10,1188.55,Flash Sale - FLA_005,178,101
+FLA_005,Flash Sale,Amazon Marketplace,2025-12-07,2025-12-07,189.0,Flash Sale - FLA_005,28,102
+FLA_005,Flash Sale,Email Marketing,2025-11-06,2025-12-25,3002.6975,Flash Sale - FLA_005,450,103
+FLA_005,Flash Sale,Facebook Ads,2025-11-13,2025-12-18,4099.320000000001,Flash Sale - FLA_005,614,104
+FLA_005,Flash Sale,Instagram Ads,2025-11-02,2025-12-26,927.74,Flash Sale - FLA_005,139,106
+FLA_005,Flash Sale,Mobile App,2025-11-09,2025-12-27,2700.2400000000002,Flash Sale - FLA_005,405,107
+FLA_005,Flash Sale,Organic Search,2025-11-03,2025-12-30,5846.25,Flash Sale - FLA_005,876,108
+FLA_005,Flash Sale,Paid Search,2025-11-11,2025-12-19,1543.17,Flash Sale - FLA_005,231,109
+FLA_005,Flash Sale,TikTok Ads,2025-11-09,2025-12-17,1817.735,Flash Sale - FLA_005,272,111
+FLA_005,Flash Sale,Website (Direct),2025-11-10,2025-12-28,3068.3599999999997,Flash Sale - FLA_005,460,112
+FLA_005,Flash Sale,YouTube Ads,2025-12-17,2025-12-17,2596.0,Flash Sale - FLA_005,389,113
+FLA_006,Flash Sale,Affiliate Marketing,2025-12-01,2025-12-15,191.84000000000003,Flash Sale - FLA_006,28,101
+FLA_006,Flash Sale,Amazon Marketplace,2025-11-28,2025-12-15,1551.1499999999999,Flash Sale - FLA_006,232,102
+FLA_006,Flash Sale,Email Marketing,2025-11-01,2025-12-30,1881.875,Flash Sale - FLA_006,282,103
+FLA_006,Flash Sale,Facebook Ads,2025-11-03,2025-12-24,4167.200000000001,Flash Sale - FLA_006,625,104
+FLA_006,Flash Sale,Influencer Marketing,2025-11-03,2025-12-23,1606.47,Flash Sale - FLA_006,240,105
+FLA_006,Flash Sale,Instagram Ads,2025-11-11,2025-12-08,664.55,Flash Sale - FLA_006,99,106
+FLA_006,Flash Sale,Mobile App,2025-11-11,2025-12-19,4122.365000000001,Flash Sale - FLA_006,618,107
+FLA_006,Flash Sale,Organic Search,2025-11-03,2025-12-27,7106.040000000001,Flash Sale - FLA_006,1065,108
+FLA_006,Flash Sale,Paid Search,2025-11-25,2025-12-20,3352.2200000000003,Flash Sale - FLA_006,502,109
+FLA_006,Flash Sale,Referral Program,2025-11-05,2025-11-05,524.85,Flash Sale - FLA_006,78,110
+FLA_006,Flash Sale,TikTok Ads,2025-11-13,2025-12-30,3206.29,Flash Sale - FLA_006,480,111
+FLA_006,Flash Sale,Website (Direct),2025-11-07,2025-12-24,5241.92,Flash Sale - FLA_006,786,112
+FLA_006,Flash Sale,WhatsApp Campaign,2025-12-08,2025-12-08,194.85,Flash Sale - FLA_006,29,114
+FLA_007,Flash Sale,Affiliate Marketing,2025-11-13,2025-12-10,288.75,Flash Sale - FLA_007,43,101
+FLA_007,Flash Sale,Amazon Marketplace,2025-12-11,2025-12-17,341.20000000000005,Flash Sale - FLA_007,51,102
+FLA_007,Flash Sale,Email Marketing,2025-11-05,2025-12-17,2404.9700000000003,Flash Sale - FLA_007,360,103
+FLA_007,Flash Sale,Facebook Ads,2025-11-03,2025-12-19,1531.25,Flash Sale - FLA_007,229,104
+FLA_007,Flash Sale,Influencer Marketing,2025-11-26,2025-12-12,763.74,Flash Sale - FLA_007,114,105
+FLA_007,Flash Sale,Instagram Ads,2025-11-11,2025-12-25,2405.83,Flash Sale - FLA_007,360,106
+FLA_007,Flash Sale,Mobile App,2025-11-05,2025-12-21,1528.76,Flash Sale - FLA_007,229,107
+FLA_007,Flash Sale,Organic Search,2025-11-10,2025-12-25,2189.69,Flash Sale - FLA_007,328,108
+FLA_007,Flash Sale,Paid Search,2025-11-02,2025-12-29,2588.7200000000003,Flash Sale - FLA_007,388,109
+FLA_007,Flash Sale,TikTok Ads,2025-12-05,2025-12-29,1189.28,Flash Sale - FLA_007,178,111
+FLA_007,Flash Sale,Website (Direct),2025-11-02,2025-12-30,3703.05,Flash Sale - FLA_007,555,112
+FLA_007,Flash Sale,WhatsApp Campaign,2025-12-27,2025-12-27,157.39499999999998,Flash Sale - FLA_007,23,114
+FLA_008,Flash Sale,Affiliate Marketing,2025-12-14,2025-12-21,557.77,Flash Sale - FLA_008,83,101
+FLA_008,Flash Sale,Amazon Marketplace,2025-11-18,2025-12-17,1499.1499999999999,Flash Sale - FLA_008,224,102
+FLA_008,Flash Sale,Email Marketing,2025-11-01,2025-12-27,3230.7700000000004,Flash Sale - FLA_008,484,103
+FLA_008,Flash Sale,Facebook Ads,2025-11-02,2025-12-11,1743.464,Flash Sale - FLA_008,261,104
+FLA_008,Flash Sale,Influencer Marketing,2025-12-02,2025-12-02,824.7500000000001,Flash Sale - FLA_008,123,105
+FLA_008,Flash Sale,Instagram Ads,2025-11-02,2025-12-25,2213.09,Flash Sale - FLA_008,331,106
+FLA_008,Flash Sale,Mobile App,2025-11-01,2025-12-29,5178.3550000000005,Flash Sale - FLA_008,776,107
+FLA_008,Flash Sale,Organic Search,2025-11-02,2025-12-25,3166.1600000000003,Flash Sale - FLA_008,474,108
+FLA_008,Flash Sale,Paid Search,2025-11-02,2025-12-26,4069.44,Flash Sale - FLA_008,610,109
+FLA_008,Flash Sale,Referral Program,2025-12-13,2025-12-13,449.7500000000001,Flash Sale - FLA_008,67,110
+FLA_008,Flash Sale,TikTok Ads,2025-11-04,2025-12-29,1359.5300000000002,Flash Sale - FLA_008,203,111
+FLA_008,Flash Sale,Website (Direct),2025-11-17,2025-12-29,6756.61,Flash Sale - FLA_008,1013,112
+FLA_008,Flash Sale,WhatsApp Campaign,2025-12-16,2025-12-16,209.9,Flash Sale - FLA_008,31,114
+FLA_008,Flash Sale,YouTube Ads,2025-11-18,2025-12-26,734.53,Flash Sale - FLA_008,110,113
+FLA_009,Flash Sale,Affiliate Marketing,2025-11-15,2025-12-24,1407.9225000000001,Flash Sale - FLA_009,211,101
+FLA_009,Flash Sale,Amazon Marketplace,2025-11-01,2025-11-22,466.8850000000001,Flash Sale - FLA_009,70,102
+FLA_009,Flash Sale,Email Marketing,2025-11-01,2025-12-13,2088.2799999999997,Flash Sale - FLA_009,313,103
+FLA_009,Flash Sale,Facebook Ads,2025-11-15,2025-12-30,1427.755,Flash Sale - FLA_009,214,104
+FLA_009,Flash Sale,Influencer Marketing,2025-11-18,2025-12-25,3333.53,Flash Sale - FLA_009,500,105
+FLA_009,Flash Sale,Instagram Ads,2025-11-08,2025-12-23,3157.4699999999993,Flash Sale - FLA_009,473,106
+FLA_009,Flash Sale,Mobile App,2025-11-02,2025-12-28,7882.99,Flash Sale - FLA_009,1182,107
+FLA_009,Flash Sale,Organic Search,2025-11-04,2025-12-24,3261.495,Flash Sale - FLA_009,489,108
+FLA_009,Flash Sale,Paid Search,2025-11-03,2025-12-16,4268.295,Flash Sale - FLA_009,640,109
+FLA_009,Flash Sale,Referral Program,2025-12-31,2025-12-31,838.8000000000001,Flash Sale - FLA_009,125,110
+FLA_009,Flash Sale,TikTok Ads,2025-11-02,2025-12-13,3044.38,Flash Sale - FLA_009,456,111
+FLA_009,Flash Sale,Website (Direct),2025-11-03,2025-12-21,6968.095,Flash Sale - FLA_009,1045,112
+FLA_009,Flash Sale,WhatsApp Campaign,2025-12-05,2025-12-05,139.9,Flash Sale - FLA_009,20,114
+FLA_010,Flash Sale,Affiliate Marketing,2025-12-24,2025-12-24,262.2375,Flash Sale - FLA_010,39,101
+FLA_010,Flash Sale,Amazon Marketplace,2025-11-19,2025-12-28,1780.76,Flash Sale - FLA_010,267,102
+FLA_010,Flash Sale,Email Marketing,2025-11-14,2025-12-26,5651.27,Flash Sale - FLA_010,847,103
+FLA_010,Flash Sale,Facebook Ads,2025-11-06,2025-12-30,4659.975,Flash Sale - FLA_010,698,104
+FLA_010,Flash Sale,Influencer Marketing,2025-11-21,2025-12-31,1460.88,Flash Sale - FLA_010,219,105
+FLA_010,Flash Sale,Instagram Ads,2025-11-09,2025-12-11,2206.965,Flash Sale - FLA_010,331,106
+FLA_010,Flash Sale,Mobile App,2025-11-05,2025-12-24,3494.3500000000004,Flash Sale - FLA_010,524,107
+FLA_010,Flash Sale,Organic Search,2025-11-04,2025-12-30,6196.030000000001,Flash Sale - FLA_010,929,108
+FLA_010,Flash Sale,Paid Search,2025-11-03,2025-12-30,10696.230000000001,Flash Sale - FLA_010,1604,109
+FLA_010,Flash Sale,Referral Program,2025-11-27,2025-11-27,599.76,Flash Sale - FLA_010,89,110
+FLA_010,Flash Sale,TikTok Ads,2025-11-19,2025-12-31,329.73,Flash Sale - FLA_010,49,111
+FLA_010,Flash Sale,Website (Direct),2025-11-04,2025-12-28,7870.055,Flash Sale - FLA_010,1180,112
+FLA_010,Flash Sale,WhatsApp Campaign,2025-12-08,2025-12-08,619.8,Flash Sale - FLA_010,92,114
+PRO_001,Product Launch,Affiliate Marketing,2025-09-02,2026-03-03,932.2,Product Launch - PRO_001,139,101
+PRO_001,Product Launch,Amazon Marketplace,2025-03-27,2026-03-10,2746.81,Product Launch - PRO_001,412,102
+PRO_001,Product Launch,Email Marketing,2025-03-20,2026-03-31,3354.3200000000006,Product Launch - PRO_001,503,103
+PRO_001,Product Launch,Facebook Ads,2025-03-03,2026-03-27,5103.400000000001,Product Launch - PRO_001,765,104
+PRO_001,Product Launch,Influencer Marketing,2025-03-18,2026-03-19,4193.445000000001,Product Launch - PRO_001,629,105
+PRO_001,Product Launch,Instagram Ads,2025-03-06,2026-03-30,5989.31,Product Launch - PRO_001,898,106
+PRO_001,Product Launch,Mobile App,2025-03-19,2026-03-27,7175.9574999999995,Product Launch - PRO_001,1076,107
+PRO_001,Product Launch,Organic Search,2025-03-02,2026-03-31,9628.6,Product Launch - PRO_001,1444,108
+PRO_001,Product Launch,Paid Search,2025-03-01,2026-03-30,12148.720000000001,Product Launch - PRO_001,1822,109
+PRO_001,Product Launch,Referral Program,2026-03-08,2026-03-08,86.85000000000002,Product Launch - PRO_001,13,110
+PRO_001,Product Launch,TikTok Ads,2025-03-08,2026-03-25,9357.545,Product Launch - PRO_001,1403,111
+PRO_001,Product Launch,Website (Direct),2025-03-01,2026-03-31,18176.2,Product Launch - PRO_001,2726,112
+PRO_001,Product Launch,WhatsApp Campaign,2025-03-24,2026-03-14,2244.7,Product Launch - PRO_001,336,114
+PRO_001,Product Launch,YouTube Ads,2025-09-02,2025-09-24,353.85,Product Launch - PRO_001,53,113
+PRO_002,Product Launch,Affiliate Marketing,2025-09-19,2025-09-25,945.92,Product Launch - PRO_002,141,101
+PRO_002,Product Launch,Amazon Marketplace,2025-09-25,2026-03-27,2275.4300000000003,Product Launch - PRO_002,341,102
+PRO_002,Product Launch,Email Marketing,2025-03-05,2026-03-30,6443.099999999999,Product Launch - PRO_002,966,103
+PRO_002,Product Launch,Facebook Ads,2025-03-12,2026-03-22,4722.17,Product Launch - PRO_002,708,104
+PRO_002,Product Launch,Influencer Marketing,2025-03-04,2026-03-31,3036.7200000000003,Product Launch - PRO_002,455,105
+PRO_002,Product Launch,Instagram Ads,2025-03-12,2026-03-09,5157.41,Product Launch - PRO_002,773,106
+PRO_002,Product Launch,Mobile App,2025-03-02,2026-03-30,6854.498,Product Launch - PRO_002,1028,107
+PRO_002,Product Launch,Organic Search,2025-03-02,2026-03-24,11245.065,Product Launch - PRO_002,1686,108
+PRO_002,Product Launch,Paid Search,2025-03-02,2026-03-27,9113.605,Product Launch - PRO_002,1367,109
+PRO_002,Product Launch,Referral Program,2025-09-08,2025-09-08,682.045,Product Launch - PRO_002,102,110
+PRO_002,Product Launch,TikTok Ads,2025-03-10,2026-03-28,5473.15,Product Launch - PRO_002,820,111
+PRO_002,Product Launch,Website (Direct),2025-03-02,2026-03-30,11299.132500000002,Product Launch - PRO_002,1694,112
+PRO_002,Product Launch,YouTube Ads,2025-03-14,2025-09-10,1559.13,Product Launch - PRO_002,233,113
+PRO_003,Product Launch,Affiliate Marketing,2025-03-27,2025-03-27,349.79999999999995,Product Launch - PRO_003,52,101
+PRO_003,Product Launch,Amazon Marketplace,2025-03-02,2026-03-03,1199.65,Product Launch - PRO_003,179,102
+PRO_003,Product Launch,Email Marketing,2025-03-16,2026-03-27,5795.72,Product Launch - PRO_003,869,103
+PRO_003,Product Launch,Facebook Ads,2025-03-06,2026-03-28,5493.360000000001,Product Launch - PRO_003,824,104
+PRO_003,Product Launch,Influencer Marketing,2025-03-01,2025-09-28,2931.09,Product Launch - PRO_003,439,105
+PRO_003,Product Launch,Instagram Ads,2025-03-03,2026-03-29,9963.955,Product Launch - PRO_003,1494,106
+PRO_003,Product Launch,Mobile App,2025-03-02,2026-03-29,2063.81,Product Launch - PRO_003,309,107
+PRO_003,Product Launch,Organic Search,2025-03-01,2026-03-29,9554.35,Product Launch - PRO_003,1433,108
+PRO_003,Product Launch,Paid Search,2025-03-08,2026-03-31,9558.92,Product Launch - PRO_003,1433,109
+PRO_003,Product Launch,Referral Program,2025-09-17,2026-03-21,1256.7600000000002,Product Launch - PRO_003,188,110
+PRO_003,Product Launch,TikTok Ads,2025-03-03,2026-03-31,6151.18,Product Launch - PRO_003,922,111
+PRO_003,Product Launch,Website (Direct),2025-03-01,2026-03-29,11678.93,Product Launch - PRO_003,1751,112
+PRO_003,Product Launch,WhatsApp Campaign,2025-09-18,2025-09-18,118.93,Product Launch - PRO_003,17,114
+PRO_003,Product Launch,YouTube Ads,2025-03-30,2025-03-30,215.88000000000005,Product Launch - PRO_003,32,113
+PRO_004,Product Launch,Affiliate Marketing,2025-03-29,2026-03-15,699.5,Product Launch - PRO_004,104,101
+PRO_004,Product Launch,Amazon Marketplace,2025-03-29,2026-03-08,2444.91,Product Launch - PRO_004,366,102
+PRO_004,Product Launch,Email Marketing,2025-03-09,2026-03-25,8756.745,Product Launch - PRO_004,1313,103
+PRO_004,Product Launch,Facebook Ads,2025-03-07,2026-03-15,7786.4,Product Launch - PRO_004,1167,104
+PRO_004,Product Launch,Influencer Marketing,2025-03-12,2025-09-29,1809.0550000000003,Product Launch - PRO_004,271,105
+PRO_004,Product Launch,Instagram Ads,2025-03-02,2026-03-27,9306.94,Product Launch - PRO_004,1396,106
+PRO_004,Product Launch,Mobile App,2025-03-01,2026-03-31,8972.065,Product Launch - PRO_004,1345,107
+PRO_004,Product Launch,Organic Search,2025-03-08,2026-03-17,6662.8589999999995,Product Launch - PRO_004,999,108
+PRO_004,Product Launch,Paid Search,2025-03-04,2026-03-26,4930.7825,Product Launch - PRO_004,739,109
+PRO_004,Product Launch,Referral Program,2025-03-06,2026-03-27,1690.15,Product Launch - PRO_004,253,110
+PRO_004,Product Launch,TikTok Ads,2025-03-08,2026-03-27,4639.28,Product Launch - PRO_004,695,111
+PRO_004,Product Launch,Website (Direct),2025-03-02,2026-03-21,12873.19,Product Launch - PRO_004,1930,112
+PRO_004,Product Launch,WhatsApp Campaign,2025-03-02,2025-09-28,1949.08,Product Launch - PRO_004,292,114
+PRO_005,Product Launch,Affiliate Marketing,2025-09-14,2025-09-14,250.0,Product Launch - PRO_005,37,101
+PRO_005,Product Launch,Amazon Marketplace,2025-03-29,2026-03-27,1023.5,Product Launch - PRO_005,153,102
+PRO_005,Product Launch,Email Marketing,2025-03-04,2026-03-22,6021.92,Product Launch - PRO_005,903,103
+PRO_005,Product Launch,Facebook Ads,2025-03-03,2026-03-28,6254.595,Product Launch - PRO_005,938,104
+PRO_005,Product Launch,Influencer Marketing,2025-03-22,2026-03-28,1615.2350000000001,Product Launch - PRO_005,242,105
+PRO_005,Product Launch,Instagram Ads,2025-03-07,2026-03-17,5207.66,Product Launch - PRO_005,781,106
+PRO_005,Product Launch,Mobile App,2025-03-02,2026-03-18,5029.285000000001,Product Launch - PRO_005,754,107
+PRO_005,Product Launch,Organic Search,2025-03-03,2026-03-30,7297.93,Product Launch - PRO_005,1094,108
+PRO_005,Product Launch,Paid Search,2025-03-02,2026-03-21,9334.745,Product Launch - PRO_005,1400,109
+PRO_005,Product Launch,TikTok Ads,2025-03-01,2026-03-20,7220.26,Product Launch - PRO_005,1083,111
+PRO_005,Product Launch,Website (Direct),2025-03-03,2026-03-30,17637.481499999998,Product Launch - PRO_005,2645,112
+PRO_005,Product Launch,WhatsApp Campaign,2025-03-07,2025-03-07,99.9,Product Launch - PRO_005,14,114
+PRO_005,Product Launch,YouTube Ads,2025-09-01,2025-09-07,716.645,Product Launch - PRO_005,107,113
+PRO_006,Product Launch,Affiliate Marketing,2025-03-26,2026-03-23,2792.1475,Product Launch - PRO_006,418,101
+PRO_006,Product Launch,Amazon Marketplace,2025-03-17,2026-03-26,3371.0924999999997,Product Launch - PRO_006,505,102
+PRO_006,Product Launch,Email Marketing,2025-03-08,2026-03-19,5956.9425,Product Launch - PRO_006,893,103
+PRO_006,Product Launch,Facebook Ads,2025-03-04,2026-03-29,6713.06,Product Launch - PRO_006,1006,104
+PRO_006,Product Launch,Influencer Marketing,2026-03-16,2026-03-30,412.55999999999995,Product Launch - PRO_006,61,105
+PRO_006,Product Launch,Instagram Ads,2025-03-03,2026-03-13,7217.9490000000005,Product Launch - PRO_006,1082,106
+PRO_006,Product Launch,Mobile App,2025-03-13,2026-03-28,9909.725,Product Launch - PRO_006,1486,107
+PRO_006,Product Launch,Organic Search,2025-03-01,2026-03-31,13636.125,Product Launch - PRO_006,2045,108
+PRO_006,Product Launch,Paid Search,2025-03-01,2026-03-28,8218.93,Product Launch - PRO_006,1232,109
+PRO_006,Product Launch,Referral Program,2025-03-07,2026-03-26,304.75,Product Launch - PRO_006,45,110
+PRO_006,Product Launch,TikTok Ads,2025-03-14,2026-03-21,3495.3900000000003,Product Launch - PRO_006,524,111
+PRO_006,Product Launch,Website (Direct),2025-03-01,2026-03-25,9553.6375,Product Launch - PRO_006,1433,112
+PRO_006,Product Launch,WhatsApp Campaign,2025-03-11,2025-03-11,169.90000000000003,Product Launch - PRO_006,25,114
+PRO_007,Product Launch,Affiliate Marketing,2025-03-02,2026-03-07,7115.700000000001,Product Launch - PRO_007,1067,101
+PRO_007,Product Launch,Amazon Marketplace,2025-03-10,2026-03-23,2884.32,Product Launch - PRO_007,432,102
+PRO_007,Product Launch,Email Marketing,2025-03-04,2026-03-24,4673.7875,Product Launch - PRO_007,701,103
+PRO_007,Product Launch,Facebook Ads,2025-03-06,2026-03-31,7905.005,Product Launch - PRO_007,1185,104
+PRO_007,Product Launch,Influencer Marketing,2026-03-05,2026-03-12,2398.0500000000006,Product Launch - PRO_007,359,105
+PRO_007,Product Launch,Instagram Ads,2025-03-01,2026-03-20,3626.68,Product Launch - PRO_007,544,106
+PRO_007,Product Launch,Mobile App,2025-03-06,2026-03-20,7692.7300000000005,Product Launch - PRO_007,1153,107
+PRO_007,Product Launch,Organic Search,2025-03-07,2026-03-29,12175.755000000001,Product Launch - PRO_007,1826,108
+PRO_007,Product Launch,Paid Search,2025-03-02,2026-03-31,10125.324999999999,Product Launch - PRO_007,1518,109
+PRO_007,Product Launch,Referral Program,2025-03-15,2026-03-16,603.74,Product Launch - PRO_007,90,110
+PRO_007,Product Launch,TikTok Ads,2025-03-04,2026-03-02,9721.565,Product Launch - PRO_007,1458,111
+PRO_007,Product Launch,Website (Direct),2025-03-12,2026-03-31,12356.438000000002,Product Launch - PRO_007,1853,112
+PRO_007,Product Launch,YouTube Ads,2025-09-07,2025-09-07,379.8,Product Launch - PRO_007,56,113
+PRO_008,Product Launch,Affiliate Marketing,2025-09-03,2026-03-17,2352.21,Product Launch - PRO_008,352,101
+PRO_008,Product Launch,Amazon Marketplace,2025-03-16,2026-03-29,3734.62,Product Launch - PRO_008,560,102
+PRO_008,Product Launch,Email Marketing,2025-03-05,2026-03-29,6360.4725,Product Launch - PRO_008,954,103
+PRO_008,Product Launch,Facebook Ads,2025-03-02,2026-03-30,13989.737,Product Launch - PRO_008,2098,104
+PRO_008,Product Launch,Influencer Marketing,2025-03-09,2026-03-22,2345.1400000000003,Product Launch - PRO_008,351,105
+PRO_008,Product Launch,Instagram Ads,2025-03-07,2026-03-31,5315.3,Product Launch - PRO_008,797,106
+PRO_008,Product Launch,Mobile App,2025-03-01,2026-03-31,9388.779999999999,Product Launch - PRO_008,1408,107
+PRO_008,Product Launch,Organic Search,2025-03-02,2026-03-27,8458.61,Product Launch - PRO_008,1268,108
+PRO_008,Product Launch,Paid Search,2025-03-04,2026-03-31,9770.205,Product Launch - PRO_008,1465,109
+PRO_008,Product Launch,Referral Program,2025-03-26,2026-03-28,542.21,Product Launch - PRO_008,81,110
+PRO_008,Product Launch,TikTok Ads,2025-03-05,2026-03-29,4859.59,Product Launch - PRO_008,728,111
+PRO_008,Product Launch,Website (Direct),2025-03-01,2026-03-29,16068.42,Product Launch - PRO_008,2410,112
+PRO_008,Product Launch,WhatsApp Campaign,2026-03-03,2026-03-09,1137.63,Product Launch - PRO_008,170,114
+PRO_008,Product Launch,YouTube Ads,2025-03-04,2026-03-26,849.2,Product Launch - PRO_008,127,113
+PRO_009,Product Launch,Affiliate Marketing,2025-09-04,2026-03-01,933.6000000000001,Product Launch - PRO_009,140,101
+PRO_009,Product Launch,Amazon Marketplace,2025-09-13,2025-09-13,284.85,Product Launch - PRO_009,42,102
+PRO_009,Product Launch,Email Marketing,2025-03-01,2026-03-29,5096.035,Product Launch - PRO_009,764,103
+PRO_009,Product Launch,Facebook Ads,2025-03-07,2026-03-27,9293.135,Product Launch - PRO_009,1393,104
+PRO_009,Product Launch,Influencer Marketing,2025-03-05,2026-03-19,4360.914,Product Launch - PRO_009,654,105
+PRO_009,Product Launch,Instagram Ads,2025-03-16,2026-03-06,5208.210000000001,Product Launch - PRO_009,781,106
+PRO_009,Product Launch,Mobile App,2025-03-10,2026-03-27,3626.7400000000002,Product Launch - PRO_009,544,107
+PRO_009,Product Launch,Organic Search,2025-03-02,2026-03-16,14848.255000000001,Product Launch - PRO_009,2227,108
+PRO_009,Product Launch,Paid Search,2025-03-07,2026-03-31,7527.355,Product Launch - PRO_009,1129,109
+PRO_009,Product Launch,Referral Program,2025-03-10,2026-03-12,4742.42,Product Launch - PRO_009,711,110
+PRO_009,Product Launch,TikTok Ads,2025-03-29,2026-03-31,2847.545,Product Launch - PRO_009,427,111
+PRO_009,Product Launch,Website (Direct),2025-03-02,2026-03-30,6666.715,Product Launch - PRO_009,1000,112
+PRO_009,Product Launch,WhatsApp Campaign,2026-03-15,2026-03-15,52.110000000000014,Product Launch - PRO_009,7,114
+PRO_009,Product Launch,YouTube Ads,2026-03-02,2026-03-02,45.465,Product Launch - PRO_009,6,113
+PRO_010,Product Launch,Affiliate Marketing,2025-03-11,2026-03-26,1320.18,Product Launch - PRO_010,198,101
+PRO_010,Product Launch,Amazon Marketplace,2025-09-30,2025-09-30,119.88,Product Launch - PRO_010,17,102
+PRO_010,Product Launch,Email Marketing,2025-03-06,2026-03-31,4421.344999999999,Product Launch - PRO_010,663,103
+PRO_010,Product Launch,Facebook Ads,2025-03-05,2026-03-28,4811.32,Product Launch - PRO_010,721,104
+PRO_010,Product Launch,Influencer Marketing,2025-03-09,2025-03-17,1799.75,Product Launch - PRO_010,269,105
+PRO_010,Product Launch,Instagram Ads,2025-03-15,2026-03-26,5285.935,Product Launch - PRO_010,792,106
+PRO_010,Product Launch,Mobile App,2025-03-23,2026-03-30,6727.625,Product Launch - PRO_010,1009,107
+PRO_010,Product Launch,Organic Search,2025-03-03,2026-03-28,6068.935,Product Launch - PRO_010,910,108
+PRO_010,Product Launch,Paid Search,2025-03-09,2026-03-30,12518.24,Product Launch - PRO_010,1877,109
+PRO_010,Product Launch,Referral Program,2025-03-03,2026-03-29,3299.21,Product Launch - PRO_010,494,110
+PRO_010,Product Launch,TikTok Ads,2025-03-11,2026-03-25,4850.2525000000005,Product Launch - PRO_010,727,111
+PRO_010,Product Launch,Website (Direct),2025-03-01,2026-03-29,10798.14,Product Launch - PRO_010,1619,112
+PRO_010,Product Launch,WhatsApp Campaign,2025-03-20,2026-03-29,1029.1100000000001,Product Launch - PRO_010,154,114
+PRO_010,Product Launch,YouTube Ads,2025-03-08,2026-03-30,1046.65,Product Launch - PRO_010,156,113
+RET_001,Retargeting,Affiliate Marketing,2025-11-22,2025-12-22,3903.3499999999995,Retargeting - RET_001,585,101
+RET_001,Retargeting,Amazon Marketplace,2025-11-23,2025-11-23,143.88,Retargeting - RET_001,21,102
+RET_001,Retargeting,Email Marketing,2025-11-10,2025-11-24,269.7,Retargeting - RET_001,40,103
+RET_001,Retargeting,Facebook Ads,2025-11-20,2025-12-28,887.0600000000002,Retargeting - RET_001,133,104
+RET_001,Retargeting,Influencer Marketing,2025-11-09,2025-11-12,383.572,Retargeting - RET_001,57,105
+RET_001,Retargeting,Instagram Ads,2025-11-08,2025-12-27,5408.440000000001,Retargeting - RET_001,811,106
+RET_001,Retargeting,Mobile App,2025-11-09,2025-12-12,595.8249999999999,Retargeting - RET_001,89,107
+RET_001,Retargeting,Organic Search,2025-11-02,2025-12-25,4648.195,Retargeting - RET_001,697,108
+RET_001,Retargeting,Paid Search,2025-12-04,2025-12-27,903.1700000000001,Retargeting - RET_001,135,109
+RET_001,Retargeting,TikTok Ads,2025-12-10,2025-12-20,782.075,Retargeting - RET_001,117,111
+RET_001,Retargeting,Website (Direct),2025-11-21,2025-12-31,1751.95,Retargeting - RET_001,262,112
+RET_001,Retargeting,WhatsApp Campaign,2025-11-07,2025-11-07,791.8800000000001,Retargeting - RET_001,118,114
+RET_002,Retargeting,Amazon Marketplace,2025-11-22,2025-11-22,369.9000000000001,Retargeting - RET_002,55,102
+RET_002,Retargeting,Email Marketing,2025-11-01,2025-12-01,1951.415,Retargeting - RET_002,292,103
+RET_002,Retargeting,Facebook Ads,2025-11-21,2025-12-24,2592.59,Retargeting - RET_002,388,104
+RET_002,Retargeting,Influencer Marketing,2025-11-19,2025-12-21,2769.745,Retargeting - RET_002,415,105
+RET_002,Retargeting,Instagram Ads,2025-12-08,2025-12-22,382.78499999999997,Retargeting - RET_002,57,106
+RET_002,Retargeting,Mobile App,2025-11-11,2025-12-19,1989.4,Retargeting - RET_002,298,107
+RET_002,Retargeting,Organic Search,2025-11-01,2025-12-15,1314.89,Retargeting - RET_002,197,108
+RET_002,Retargeting,Paid Search,2025-11-06,2025-12-30,5528.955,Retargeting - RET_002,829,109
+RET_002,Retargeting,Referral Program,2025-11-15,2025-11-19,796.3199999999999,Retargeting - RET_002,119,110
+RET_002,Retargeting,TikTok Ads,2025-12-31,2025-12-31,143.76,Retargeting - RET_002,21,111
+RET_002,Retargeting,Website (Direct),2025-11-05,2025-12-24,3576.1325,Retargeting - RET_002,536,112
+RET_002,Retargeting,WhatsApp Campaign,2025-11-01,2025-11-01,599.7,Retargeting - RET_002,89,114
+RET_003,Retargeting,Affiliate Marketing,2025-11-15,2025-11-15,699.6499999999999,Retargeting - RET_003,104,101
+RET_003,Retargeting,Amazon Marketplace,2025-12-19,2025-12-19,215.88000000000005,Retargeting - RET_003,32,102
+RET_003,Retargeting,Email Marketing,2025-11-04,2025-12-23,1086.175,Retargeting - RET_003,162,103
+RET_003,Retargeting,Facebook Ads,2025-11-15,2025-12-31,2668.2500000000005,Retargeting - RET_003,400,104
+RET_003,Retargeting,Influencer Marketing,2025-11-22,2025-12-28,1520.0900000000001,Retargeting - RET_003,228,105
+RET_003,Retargeting,Instagram Ads,2025-12-11,2025-12-25,2031.1000000000001,Retargeting - RET_003,304,106
+RET_003,Retargeting,Mobile App,2025-11-13,2025-12-19,1244.77,Retargeting - RET_003,186,107
+RET_003,Retargeting,Organic Search,2025-11-03,2025-12-11,4222.62,Retargeting - RET_003,633,108
+RET_003,Retargeting,Paid Search,2025-11-06,2025-12-30,2388.4,Retargeting - RET_003,358,109
+RET_003,Retargeting,TikTok Ads,2025-12-12,2025-12-16,947.9,Retargeting - RET_003,142,111
+RET_003,Retargeting,Website (Direct),2025-11-22,2025-12-28,1762.5550000000003,Retargeting - RET_003,264,112
+RET_003,Retargeting,YouTube Ads,2025-12-01,2025-12-01,339.8000000000001,Retargeting - RET_003,50,113
+RET_004,Retargeting,Affiliate Marketing,2025-11-02,2025-11-15,351.79999999999995,Retargeting - RET_004,52,101
+RET_004,Retargeting,Email Marketing,2025-11-04,2025-12-14,1777.3499999999995,Retargeting - RET_004,266,103
+RET_004,Retargeting,Facebook Ads,2025-11-04,2025-11-26,900.3100000000002,Retargeting - RET_004,135,104
+RET_004,Retargeting,Influencer Marketing,2025-12-24,2025-12-24,1349.5499999999995,Retargeting - RET_004,202,105
+RET_004,Retargeting,Instagram Ads,2025-12-04,2025-12-09,939.2,Retargeting - RET_004,140,106
+RET_004,Retargeting,Mobile App,2025-11-17,2025-12-21,2160.34,Retargeting - RET_004,324,107
+RET_004,Retargeting,Organic Search,2025-11-02,2025-12-29,2759.7650000000003,Retargeting - RET_004,413,108
+RET_004,Retargeting,Paid Search,2025-11-12,2025-12-24,1636.6349999999998,Retargeting - RET_004,245,109
+RET_004,Retargeting,TikTok Ads,2025-12-06,2025-12-15,761.3500000000001,Retargeting - RET_004,114,111
+RET_004,Retargeting,Website (Direct),2025-11-07,2025-12-15,1285.14,Retargeting - RET_004,192,112
+RET_005,Retargeting,Amazon Marketplace,2025-12-16,2025-12-16,1049.65,Retargeting - RET_005,157,102
+RET_005,Retargeting,Email Marketing,2025-12-08,2025-12-22,1145.43,Retargeting - RET_005,171,103
+RET_005,Retargeting,Facebook Ads,2025-11-07,2025-12-10,887.12,Retargeting - RET_005,133,104
+RET_005,Retargeting,Instagram Ads,2025-11-24,2025-12-26,605.5450000000001,Retargeting - RET_005,90,106
+RET_005,Retargeting,Mobile App,2025-11-01,2025-12-21,4366.28,Retargeting - RET_005,654,107
+RET_005,Retargeting,Organic Search,2025-11-02,2025-12-29,6763.459999999999,Retargeting - RET_005,1014,108
+RET_005,Retargeting,Paid Search,2025-11-14,2025-12-19,1123.975,Retargeting - RET_005,168,109
+RET_005,Retargeting,Referral Program,2025-11-14,2025-11-28,803.8499999999999,Retargeting - RET_005,120,110
+RET_005,Retargeting,TikTok Ads,2025-12-05,2025-12-05,196.7625,Retargeting - RET_005,29,111
+RET_005,Retargeting,Website (Direct),2025-12-12,2025-12-30,2203.7550000000006,Retargeting - RET_005,330,112
+RET_005,Retargeting,WhatsApp Campaign,2025-12-24,2025-12-24,263.88,Retargeting - RET_005,39,114
+RET_006,Retargeting,Affiliate Marketing,2025-11-29,2025-11-29,922.4,Retargeting - RET_006,138,101
+RET_006,Retargeting,Amazon Marketplace,2025-11-21,2025-12-18,867.19,Retargeting - RET_006,130,102
+RET_006,Retargeting,Email Marketing,2025-11-08,2025-12-20,939.4000000000001,Retargeting - RET_006,140,103
+RET_006,Retargeting,Facebook Ads,2025-11-19,2025-12-11,1499.4,Retargeting - RET_006,224,104
+RET_006,Retargeting,Instagram Ads,2025-11-30,2025-12-30,2403.0800000000004,Retargeting - RET_006,360,106
+RET_006,Retargeting,Mobile App,2025-11-15,2025-12-26,1847.0,Retargeting - RET_006,277,107
+RET_006,Retargeting,Organic Search,2025-12-14,2025-12-21,3455.5600000000004,Retargeting - RET_006,518,108
+RET_006,Retargeting,Paid Search,2025-11-06,2025-12-24,2624.4700000000003,Retargeting - RET_006,393,109
+RET_006,Retargeting,TikTok Ads,2025-11-20,2025-12-30,713.0425,Retargeting - RET_006,106,111
+RET_006,Retargeting,Website (Direct),2025-11-09,2025-12-20,3337.8050000000003,Retargeting - RET_006,500,112
+RET_006,Retargeting,YouTube Ads,2025-11-27,2025-11-28,469.86499999999995,Retargeting - RET_006,70,113
+RET_007,Retargeting,Email Marketing,2025-11-17,2025-12-10,1311.9,Retargeting - RET_007,196,103
+RET_007,Retargeting,Facebook Ads,2025-11-09,2025-12-21,1635.14,Retargeting - RET_007,245,104
+RET_007,Retargeting,Influencer Marketing,2025-11-03,2025-12-02,1103.1,Retargeting - RET_007,165,105
+RET_007,Retargeting,Instagram Ads,2025-12-04,2025-12-04,1049.65,Retargeting - RET_007,157,106
+RET_007,Retargeting,Mobile App,2025-11-10,2025-12-29,3926.755,Retargeting - RET_007,589,107
+RET_007,Retargeting,Organic Search,2025-11-07,2025-12-28,1443.4,Retargeting - RET_007,216,108
+RET_007,Retargeting,Paid Search,2025-11-28,2025-12-19,1746.2,Retargeting - RET_007,261,109
+RET_007,Retargeting,Referral Program,2025-11-07,2025-11-07,134.0,Retargeting - RET_007,20,110
+RET_007,Retargeting,TikTok Ads,2025-11-12,2025-12-03,1743.4,Retargeting - RET_007,261,111
+RET_007,Retargeting,Website (Direct),2025-11-11,2025-12-18,1609.73,Retargeting - RET_007,241,112
+RET_007,Retargeting,YouTube Ads,2025-12-27,2025-12-27,323.88,Retargeting - RET_007,48,113
+RET_008,Retargeting,Affiliate Marketing,2025-12-15,2025-12-15,104.93,Retargeting - RET_008,15,101
+RET_008,Retargeting,Amazon Marketplace,2025-11-28,2025-11-28,149.95,Retargeting - RET_008,22,102
+RET_008,Retargeting,Email Marketing,2025-11-03,2025-12-23,1059.8200000000002,Retargeting - RET_008,158,103
+RET_008,Retargeting,Facebook Ads,2025-11-02,2025-11-02,547.35,Retargeting - RET_008,82,104
+RET_008,Retargeting,Influencer Marketing,2025-11-01,2025-12-22,2438.61,Retargeting - RET_008,365,105
+RET_008,Retargeting,Instagram Ads,2025-11-04,2025-12-29,2290.62,Retargeting - RET_008,343,106
+RET_008,Retargeting,Mobile App,2025-11-25,2025-11-28,363.525,Retargeting - RET_008,54,107
+RET_008,Retargeting,Organic Search,2025-11-11,2025-11-25,1019.4499999999999,Retargeting - RET_008,152,108
+RET_008,Retargeting,Paid Search,2025-11-19,2025-12-26,1699.3000000000002,Retargeting - RET_008,254,109
+RET_008,Retargeting,TikTok Ads,2025-11-10,2025-12-30,419.76,Retargeting - RET_008,62,111
+RET_008,Retargeting,Website (Direct),2025-11-11,2025-12-23,3305.9400000000005,Retargeting - RET_008,495,112
+RET_008,Retargeting,WhatsApp Campaign,2025-12-20,2025-12-20,74.95,Retargeting - RET_008,11,114
+RET_009,Retargeting,Amazon Marketplace,2025-11-12,2025-11-12,174.89999999999998,Retargeting - RET_009,26,102
+RET_009,Retargeting,Email Marketing,2025-11-13,2025-12-25,433.64,Retargeting - RET_009,65,103
+RET_009,Retargeting,Facebook Ads,2025-11-09,2025-12-24,1279.5000000000002,Retargeting - RET_009,191,104
+RET_009,Retargeting,Influencer Marketing,2025-11-04,2025-11-04,419.8499999999999,Retargeting - RET_009,62,105
+RET_009,Retargeting,Instagram Ads,2025-12-08,2025-12-08,359.88,Retargeting - RET_009,53,106
+RET_009,Retargeting,Organic Search,2025-11-20,2025-12-31,7413.79,Retargeting - RET_009,1112,108
+RET_009,Retargeting,Paid Search,2025-11-04,2025-12-21,3642.665,Retargeting - RET_009,546,109
+RET_009,Retargeting,Referral Program,2025-12-14,2025-12-14,287.25,Retargeting - RET_009,43,110
+RET_009,Retargeting,TikTok Ads,2025-11-05,2025-12-18,1033.12,Retargeting - RET_009,154,111
+RET_009,Retargeting,Website (Direct),2025-11-05,2025-12-14,4127.08,Retargeting - RET_009,619,112
+RET_010,Retargeting,Affiliate Marketing,2025-11-08,2025-11-11,687.5999999999999,Retargeting - RET_010,103,101
+RET_010,Retargeting,Email Marketing,2025-11-18,2025-12-27,885.5699999999999,Retargeting - RET_010,132,103
+RET_010,Retargeting,Facebook Ads,2025-11-21,2025-12-27,653.3900000000001,Retargeting - RET_010,98,104
+RET_010,Retargeting,Influencer Marketing,2025-12-24,2025-12-24,155.88,Retargeting - RET_010,23,105
+RET_010,Retargeting,Instagram Ads,2025-11-10,2025-12-29,1609.865,Retargeting - RET_010,241,106
+RET_010,Retargeting,Mobile App,2025-11-05,2025-12-29,4639.290000000001,Retargeting - RET_010,695,107
+RET_010,Retargeting,Organic Search,2025-11-26,2025-12-13,326.67,Retargeting - RET_010,49,108
+RET_010,Retargeting,Paid Search,2025-11-01,2025-12-07,5023.62,Retargeting - RET_010,753,109
+RET_010,Retargeting,Referral Program,2025-11-13,2025-12-13,518.77,Retargeting - RET_010,77,110
+RET_010,Retargeting,TikTok Ads,2025-11-01,2025-12-25,3167.3599999999997,Retargeting - RET_010,475,111
+RET_010,Retargeting,Website (Direct),2025-11-01,2025-12-07,1824.3000000000002,Retargeting - RET_010,273,112
+RET_010,Retargeting,WhatsApp Campaign,2025-11-30,2025-12-31,359.82000000000005,Retargeting - RET_010,53,114
+RET_010,Retargeting,YouTube Ads,2025-11-13,2025-12-03,1034.55,Retargeting - RET_010,155,113
+SEA_001,Seasonal Promotion,Affiliate Marketing,2025-11-29,2025-12-26,311.76,Seasonal Promotion - SEA_001,46,101
+SEA_001,Seasonal Promotion,Amazon Marketplace,2025-11-07,2025-12-29,1565.08,Seasonal Promotion - SEA_001,234,102
+SEA_001,Seasonal Promotion,Email Marketing,2025-11-07,2025-12-30,5618.340000000001,Seasonal Promotion - SEA_001,842,103
+SEA_001,Seasonal Promotion,Facebook Ads,2025-11-02,2025-12-19,849.22,Seasonal Promotion - SEA_001,127,104
+SEA_001,Seasonal Promotion,Influencer Marketing,2025-11-07,2025-12-24,4038.495,Seasonal Promotion - SEA_001,605,105
+SEA_001,Seasonal Promotion,Instagram Ads,2025-11-03,2025-12-25,6016.97,Seasonal Promotion - SEA_001,902,106
+SEA_001,Seasonal Promotion,Mobile App,2025-11-01,2025-12-28,7058.795,Seasonal Promotion - SEA_001,1058,107
+SEA_001,Seasonal Promotion,Organic Search,2025-11-03,2025-12-08,3806.635,Seasonal Promotion - SEA_001,570,108
+SEA_001,Seasonal Promotion,Paid Search,2025-11-03,2025-12-25,10140.060000000001,Seasonal Promotion - SEA_001,1521,109
+SEA_001,Seasonal Promotion,Referral Program,2025-11-19,2025-12-18,1095.115,Seasonal Promotion - SEA_001,164,110
+SEA_001,Seasonal Promotion,TikTok Ads,2025-11-02,2025-12-21,1093.25,Seasonal Promotion - SEA_001,163,111
+SEA_001,Seasonal Promotion,Website (Direct),2025-11-12,2025-12-30,12130.925,Seasonal Promotion - SEA_001,1819,112
+SEA_002,Seasonal Promotion,Amazon Marketplace,2025-11-11,2025-12-27,1072.43,Seasonal Promotion - SEA_002,160,102
+SEA_002,Seasonal Promotion,Email Marketing,2025-11-04,2025-12-20,1359.105,Seasonal Promotion - SEA_002,203,103
+SEA_002,Seasonal Promotion,Facebook Ads,2025-11-02,2025-12-27,6709.325000000001,Seasonal Promotion - SEA_002,1006,104
+SEA_002,Seasonal Promotion,Influencer Marketing,2025-11-01,2025-11-01,879.8000000000002,Seasonal Promotion - SEA_002,131,105
+SEA_002,Seasonal Promotion,Instagram Ads,2025-11-12,2025-12-17,1164.76,Seasonal Promotion - SEA_002,174,106
+SEA_002,Seasonal Promotion,Mobile App,2025-11-26,2025-12-29,1572.075,Seasonal Promotion - SEA_002,235,107
+SEA_002,Seasonal Promotion,Organic Search,2025-11-04,2025-12-26,4551.08,Seasonal Promotion - SEA_002,682,108
+SEA_002,Seasonal Promotion,Paid Search,2025-11-16,2025-12-27,1609.005,Seasonal Promotion - SEA_002,241,109
+SEA_002,Seasonal Promotion,Referral Program,2025-12-03,2025-12-24,359.76,Seasonal Promotion - SEA_002,53,110
+SEA_002,Seasonal Promotion,TikTok Ads,2025-11-05,2025-12-30,1952.2625,Seasonal Promotion - SEA_002,292,111
+SEA_002,Seasonal Promotion,Website (Direct),2025-11-02,2025-12-24,4846.295,Seasonal Promotion - SEA_002,726,112
+SEA_002,Seasonal Promotion,WhatsApp Campaign,2025-12-28,2025-12-28,512.865,Seasonal Promotion - SEA_002,76,114
+SEA_003,Seasonal Promotion,Amazon Marketplace,2025-11-03,2025-12-21,1674.01,Seasonal Promotion - SEA_003,251,102
+SEA_003,Seasonal Promotion,Email Marketing,2025-11-05,2025-12-22,2185.685,Seasonal Promotion - SEA_003,327,103
+SEA_003,Seasonal Promotion,Facebook Ads,2025-11-01,2025-12-16,2860.51,Seasonal Promotion - SEA_003,429,104
+SEA_003,Seasonal Promotion,Influencer Marketing,2025-12-06,2025-12-28,839.3500000000001,Seasonal Promotion - SEA_003,125,105
+SEA_003,Seasonal Promotion,Instagram Ads,2025-11-02,2025-12-25,1776.5500000000002,Seasonal Promotion - SEA_003,266,106
+SEA_003,Seasonal Promotion,Mobile App,2025-11-03,2025-12-28,4526.85,Seasonal Promotion - SEA_003,679,107
+SEA_003,Seasonal Promotion,Organic Search,2025-11-02,2025-12-30,6380.44,Seasonal Promotion - SEA_003,957,108
+SEA_003,Seasonal Promotion,Paid Search,2025-11-06,2025-12-30,5491.495,Seasonal Promotion - SEA_003,823,109
+SEA_003,Seasonal Promotion,TikTok Ads,2025-11-19,2025-12-07,3656.35,Seasonal Promotion - SEA_003,548,111
+SEA_003,Seasonal Promotion,Website (Direct),2025-11-05,2025-12-17,5107.715,Seasonal Promotion - SEA_003,766,112
+SEA_003,Seasonal Promotion,WhatsApp Campaign,2025-11-03,2025-11-05,654.3250000000002,Seasonal Promotion - SEA_003,98,114
+SEA_003,Seasonal Promotion,YouTube Ads,2025-11-29,2025-11-29,940.1,Seasonal Promotion - SEA_003,141,113
+SEA_004,Seasonal Promotion,Affiliate Marketing,2025-12-05,2025-12-30,344.85,Seasonal Promotion - SEA_004,51,101
+SEA_004,Seasonal Promotion,Amazon Marketplace,2025-11-30,2025-11-30,159.92,Seasonal Promotion - SEA_004,23,102
+SEA_004,Seasonal Promotion,Email Marketing,2025-11-18,2025-12-26,3295.3199999999997,Seasonal Promotion - SEA_004,494,103
+SEA_004,Seasonal Promotion,Facebook Ads,2025-11-25,2025-12-26,2068.11,Seasonal Promotion - SEA_004,310,104
+SEA_004,Seasonal Promotion,Influencer Marketing,2025-11-10,2025-12-22,1668.1100000000001,Seasonal Promotion - SEA_004,250,105
+SEA_004,Seasonal Promotion,Instagram Ads,2025-11-06,2025-12-26,4987.165,Seasonal Promotion - SEA_004,748,106
+SEA_004,Seasonal Promotion,Mobile App,2025-11-02,2025-12-21,2902.0750000000003,Seasonal Promotion - SEA_004,435,107
+SEA_004,Seasonal Promotion,Organic Search,2025-11-03,2025-12-29,7251.68,Seasonal Promotion - SEA_004,1087,108
+SEA_004,Seasonal Promotion,Paid Search,2025-11-05,2025-12-23,4613.1900000000005,Seasonal Promotion - SEA_004,691,109
+SEA_004,Seasonal Promotion,Referral Program,2025-11-17,2025-12-23,1869.42,Seasonal Promotion - SEA_004,280,110
+SEA_004,Seasonal Promotion,TikTok Ads,2025-11-13,2025-12-13,1765.2599999999998,Seasonal Promotion - SEA_004,264,111
+SEA_004,Seasonal Promotion,Website (Direct),2025-11-04,2025-12-30,3215.7349999999997,Seasonal Promotion - SEA_004,482,112
+SEA_005,Seasonal Promotion,Affiliate Marketing,2025-11-09,2025-11-09,959.36,Seasonal Promotion - SEA_005,143,101
+SEA_005,Seasonal Promotion,Amazon Marketplace,2025-11-11,2025-12-23,604.5,Seasonal Promotion - SEA_005,90,102
+SEA_005,Seasonal Promotion,Email Marketing,2025-11-04,2025-12-22,4633.17,Seasonal Promotion - SEA_005,694,103
+SEA_005,Seasonal Promotion,Facebook Ads,2025-11-20,2025-12-28,3899.94,Seasonal Promotion - SEA_005,584,104
+SEA_005,Seasonal Promotion,Influencer Marketing,2025-11-03,2025-12-29,1112.2700000000002,Seasonal Promotion - SEA_005,166,105
+SEA_005,Seasonal Promotion,Instagram Ads,2025-11-10,2025-12-31,4249.13,Seasonal Promotion - SEA_005,637,106
+SEA_005,Seasonal Promotion,Mobile App,2025-11-04,2025-12-31,5645.955,Seasonal Promotion - SEA_005,846,107
+SEA_005,Seasonal Promotion,Organic Search,2025-11-02,2025-12-26,3361.3925,Seasonal Promotion - SEA_005,504,108
+SEA_005,Seasonal Promotion,Paid Search,2025-11-02,2025-12-30,8802.72,Seasonal Promotion - SEA_005,1320,109
+SEA_005,Seasonal Promotion,Referral Program,2025-11-25,2025-12-02,837.4900000000001,Seasonal Promotion - SEA_005,125,110
+SEA_005,Seasonal Promotion,TikTok Ads,2025-11-29,2025-12-31,668.1,Seasonal Promotion - SEA_005,100,111
+SEA_005,Seasonal Promotion,Website (Direct),2025-11-05,2025-12-30,8519.89,Seasonal Promotion - SEA_005,1277,112
+SEA_005,Seasonal Promotion,WhatsApp Campaign,2025-12-05,2025-12-05,194.85,Seasonal Promotion - SEA_005,29,114
+SEA_006,Seasonal Promotion,Affiliate Marketing,2025-11-27,2025-12-12,304.8,Seasonal Promotion - SEA_006,45,101
+SEA_006,Seasonal Promotion,Amazon Marketplace,2025-12-01,2025-12-01,250.0,Seasonal Promotion - SEA_006,37,102
+SEA_006,Seasonal Promotion,Email Marketing,2025-11-07,2025-12-29,3874.2900000000004,Seasonal Promotion - SEA_006,581,103
+SEA_006,Seasonal Promotion,Facebook Ads,2025-11-03,2025-12-31,5184.275,Seasonal Promotion - SEA_006,777,104
+SEA_006,Seasonal Promotion,Influencer Marketing,2025-11-01,2025-12-23,284.105,Seasonal Promotion - SEA_006,42,105
+SEA_006,Seasonal Promotion,Instagram Ads,2025-11-11,2025-12-25,2062.9500000000003,Seasonal Promotion - SEA_006,309,106
+SEA_006,Seasonal Promotion,Mobile App,2025-11-13,2025-12-28,3107.6700000000005,Seasonal Promotion - SEA_006,466,107
+SEA_006,Seasonal Promotion,Organic Search,2025-11-03,2025-12-22,5750.555,Seasonal Promotion - SEA_006,862,108
+SEA_006,Seasonal Promotion,Paid Search,2025-11-03,2025-12-25,9665.64,Seasonal Promotion - SEA_006,1449,109
+SEA_006,Seasonal Promotion,Referral Program,2025-11-27,2025-12-15,668.5300000000001,Seasonal Promotion - SEA_006,100,110
+SEA_006,Seasonal Promotion,TikTok Ads,2025-11-18,2025-12-19,1521.67,Seasonal Promotion - SEA_006,228,111
+SEA_006,Seasonal Promotion,Website (Direct),2025-11-04,2025-12-21,3172.1450000000004,Seasonal Promotion - SEA_006,475,112
+SEA_007,Seasonal Promotion,Affiliate Marketing,2025-11-24,2025-12-22,205.92000000000002,Seasonal Promotion - SEA_007,30,101
+SEA_007,Seasonal Promotion,Amazon Marketplace,2025-11-06,2025-11-26,2097.35,Seasonal Promotion - SEA_007,314,102
+SEA_007,Seasonal Promotion,Email Marketing,2025-11-19,2025-12-23,3666.98,Seasonal Promotion - SEA_007,550,103
+SEA_007,Seasonal Promotion,Facebook Ads,2025-11-10,2025-12-31,2842.05,Seasonal Promotion - SEA_007,426,104
+SEA_007,Seasonal Promotion,Influencer Marketing,2025-11-19,2025-11-19,599.8,Seasonal Promotion - SEA_007,89,105
+SEA_007,Seasonal Promotion,Instagram Ads,2025-11-13,2025-12-30,1310.75,Seasonal Promotion - SEA_007,196,106
+SEA_007,Seasonal Promotion,Mobile App,2025-11-13,2025-12-27,2616.79,Seasonal Promotion - SEA_007,392,107
+SEA_007,Seasonal Promotion,Organic Search,2025-11-03,2025-12-25,7147.64,Seasonal Promotion - SEA_007,1072,108
+SEA_007,Seasonal Promotion,Paid Search,2025-11-03,2025-12-25,6141.29,Seasonal Promotion - SEA_007,921,109
+SEA_007,Seasonal Promotion,Referral Program,2025-12-17,2025-12-17,549.75,Seasonal Promotion - SEA_007,82,110
+SEA_007,Seasonal Promotion,TikTok Ads,2025-11-02,2025-12-10,2651.63,Seasonal Promotion - SEA_007,397,111
+SEA_007,Seasonal Promotion,Website (Direct),2025-11-10,2025-12-30,7882.8,Seasonal Promotion - SEA_007,1182,112
+SEA_007,Seasonal Promotion,WhatsApp Campaign,2025-12-26,2025-12-26,203.88000000000005,Seasonal Promotion - SEA_007,30,114
+SEA_007,Seasonal Promotion,YouTube Ads,2025-11-14,2025-11-14,299.85,Seasonal Promotion - SEA_007,44,113
+SEA_008,Seasonal Promotion,Affiliate Marketing,2025-11-12,2025-12-08,1209.815,Seasonal Promotion - SEA_008,181,101
+SEA_008,Seasonal Promotion,Amazon Marketplace,2025-12-01,2025-12-06,634.25,Seasonal Promotion - SEA_008,95,102
+SEA_008,Seasonal Promotion,Email Marketing,2025-11-06,2025-12-12,2394.3500000000004,Seasonal Promotion - SEA_008,359,103
+SEA_008,Seasonal Promotion,Facebook Ads,2025-11-11,2025-12-29,2843.73,Seasonal Promotion - SEA_008,426,104
+SEA_008,Seasonal Promotion,Influencer Marketing,2025-12-09,2025-12-24,667.07,Seasonal Promotion - SEA_008,100,105
+SEA_008,Seasonal Promotion,Instagram Ads,2025-11-03,2025-12-15,537.3,Seasonal Promotion - SEA_008,80,106
+SEA_008,Seasonal Promotion,Mobile App,2025-11-04,2025-12-16,3747.08,Seasonal Promotion - SEA_008,562,107
+SEA_008,Seasonal Promotion,Organic Search,2025-11-05,2025-12-30,5382.275,Seasonal Promotion - SEA_008,807,108
+SEA_008,Seasonal Promotion,Paid Search,2025-11-01,2025-12-31,1459.8300000000002,Seasonal Promotion - SEA_008,218,109
+SEA_008,Seasonal Promotion,Referral Program,2025-11-18,2025-12-14,1179.72,Seasonal Promotion - SEA_008,176,110
+SEA_008,Seasonal Promotion,TikTok Ads,2025-11-02,2025-12-24,5190.92,Seasonal Promotion - SEA_008,778,111
+SEA_008,Seasonal Promotion,Website (Direct),2025-11-02,2025-12-26,7975.820000000001,Seasonal Promotion - SEA_008,1196,112
+SEA_008,Seasonal Promotion,WhatsApp Campaign,2025-12-24,2025-12-24,189.5,Seasonal Promotion - SEA_008,28,114
+SEA_008,Seasonal Promotion,YouTube Ads,2025-12-06,2025-12-06,107.40000000000002,Seasonal Promotion - SEA_008,16,113
+SEA_009,Seasonal Promotion,Affiliate Marketing,2025-11-01,2025-12-05,1067.59,Seasonal Promotion - SEA_009,160,101
+SEA_009,Seasonal Promotion,Amazon Marketplace,2025-12-02,2025-12-19,1026.92,Seasonal Promotion - SEA_009,154,102
+SEA_009,Seasonal Promotion,Email Marketing,2025-11-06,2025-12-28,6540.52,Seasonal Promotion - SEA_009,981,103
+SEA_009,Seasonal Promotion,Facebook Ads,2025-11-03,2025-12-24,4190.955,Seasonal Promotion - SEA_009,628,104
+SEA_009,Seasonal Promotion,Influencer Marketing,2025-11-04,2025-12-31,2169.24,Seasonal Promotion - SEA_009,325,105
+SEA_009,Seasonal Promotion,Instagram Ads,2025-11-21,2025-12-31,4686.63,Seasonal Promotion - SEA_009,702,106
+SEA_009,Seasonal Promotion,Mobile App,2025-11-09,2025-12-29,3037.4900000000002,Seasonal Promotion - SEA_009,455,107
+SEA_009,Seasonal Promotion,Organic Search,2025-11-03,2025-12-28,10821.255000000001,Seasonal Promotion - SEA_009,1623,108
+SEA_009,Seasonal Promotion,Paid Search,2025-11-09,2025-12-26,5897.49,Seasonal Promotion - SEA_009,884,109
+SEA_009,Seasonal Promotion,Referral Program,2025-11-11,2025-12-02,603.25,Seasonal Promotion - SEA_009,90,110
+SEA_009,Seasonal Promotion,TikTok Ads,2025-11-06,2025-12-02,1896.3,Seasonal Promotion - SEA_009,284,111
+SEA_009,Seasonal Promotion,Website (Direct),2025-11-10,2025-12-31,10676.435000000001,Seasonal Promotion - SEA_009,1601,112
+SEA_010,Seasonal Promotion,Affiliate Marketing,2025-11-01,2025-11-19,995.0400000000001,Seasonal Promotion - SEA_010,149,101
+SEA_010,Seasonal Promotion,Amazon Marketplace,2025-11-13,2025-12-11,839.76,Seasonal Promotion - SEA_010,125,102
+SEA_010,Seasonal Promotion,Email Marketing,2025-11-09,2025-12-25,2718.07,Seasonal Promotion - SEA_010,407,103
+SEA_010,Seasonal Promotion,Facebook Ads,2025-11-13,2025-12-14,2285.95,Seasonal Promotion - SEA_010,342,104
+SEA_010,Seasonal Promotion,Influencer Marketing,2025-11-18,2025-12-27,1559.38,Seasonal Promotion - SEA_010,233,105
+SEA_010,Seasonal Promotion,Instagram Ads,2025-11-03,2025-12-30,1908.88,Seasonal Promotion - SEA_010,286,106
+SEA_010,Seasonal Promotion,Mobile App,2025-11-12,2025-12-26,3548.625,Seasonal Promotion - SEA_010,532,107
+SEA_010,Seasonal Promotion,Organic Search,2025-11-08,2025-12-30,6271.965,Seasonal Promotion - SEA_010,940,108
+SEA_010,Seasonal Promotion,Paid Search,2025-11-10,2025-12-29,2281.205,Seasonal Promotion - SEA_010,342,109
+SEA_010,Seasonal Promotion,Referral Program,2025-11-11,2025-11-11,699.8000000000001,Seasonal Promotion - SEA_010,104,110
+SEA_010,Seasonal Promotion,TikTok Ads,2025-11-05,2025-12-21,2721.68,Seasonal Promotion - SEA_010,408,111
+SEA_010,Seasonal Promotion,Website (Direct),2025-11-05,2025-12-17,10779.16,Seasonal Promotion - SEA_010,1616,112
+SEA_010,Seasonal Promotion,WhatsApp Campaign,2025-12-05,2025-12-05,298.5,Seasonal Promotion - SEA_010,44,114
+TRA_001,Traffic,Affiliate Marketing,2025-02-11,2026-06-02,4953.6900000000005,Traffic - TRA_001,743,101
+TRA_001,Traffic,Amazon Marketplace,2025-02-12,2026-06-15,2194.49,Traffic - TRA_001,329,102
+TRA_001,Traffic,Email Marketing,2025-01-22,2026-06-14,10193.75,Traffic - TRA_001,1529,103
+TRA_001,Traffic,Facebook Ads,2025-01-01,2026-06-09,12015.390000000001,Traffic - TRA_001,1802,104
+TRA_001,Traffic,Influencer Marketing,2025-01-02,2026-01-19,5170.4400000000005,Traffic - TRA_001,775,105
+TRA_001,Traffic,Instagram Ads,2025-01-14,2026-06-15,5326.715,Traffic - TRA_001,799,106
+TRA_001,Traffic,Mobile App,2025-01-03,2026-06-05,13838.24,Traffic - TRA_001,2075,107
+TRA_001,Traffic,Organic Search,2025-01-16,2026-06-04,8454.1,Traffic - TRA_001,1268,108
+TRA_001,Traffic,Paid Search,2025-01-18,2026-06-15,13387.005000000001,Traffic - TRA_001,2008,109
+TRA_001,Traffic,TikTok Ads,2025-01-08,2026-06-11,14935.5125,Traffic - TRA_001,2240,111
+TRA_001,Traffic,Website (Direct),2025-01-06,2026-06-15,12778.005,Traffic - TRA_001,1916,112
+TRA_001,Traffic,WhatsApp Campaign,2025-02-08,2026-02-24,2137.65,Traffic - TRA_001,320,114
+TRA_001,Traffic,YouTube Ads,2026-01-21,2026-01-21,661.395,Traffic - TRA_001,99,113
+TRA_002,Traffic,Affiliate Marketing,2025-01-29,2026-06-01,3558.99,Traffic - TRA_002,533,101
+TRA_002,Traffic,Amazon Marketplace,2025-01-11,2025-07-12,1489.42,Traffic - TRA_002,223,102
+TRA_002,Traffic,Email Marketing,2025-01-12,2026-01-23,4245.030000000001,Traffic - TRA_002,636,103
+TRA_002,Traffic,Facebook Ads,2025-01-10,2026-02-25,9284.175,Traffic - TRA_002,1392,104
+TRA_002,Traffic,Influencer Marketing,2025-02-02,2025-08-19,1872.02,Traffic - TRA_002,280,105
+TRA_002,Traffic,Instagram Ads,2025-01-16,2026-06-15,9416.980000000001,Traffic - TRA_002,1412,106
+TRA_002,Traffic,Mobile App,2025-01-06,2026-06-15,8479.4775,Traffic - TRA_002,1271,107
+TRA_002,Traffic,Organic Search,2025-01-04,2026-06-11,13343.12,Traffic - TRA_002,2001,108
+TRA_002,Traffic,Paid Search,2025-01-15,2026-06-15,14687.5875,Traffic - TRA_002,2203,109
+TRA_002,Traffic,Referral Program,2025-01-12,2026-02-03,2675.2099999999996,Traffic - TRA_002,401,110
+TRA_002,Traffic,TikTok Ads,2025-01-02,2026-06-08,7317.115000000001,Traffic - TRA_002,1097,111
+TRA_002,Traffic,Website (Direct),2025-01-03,2026-06-11,20747.22,Traffic - TRA_002,3112,112
+TRA_002,Traffic,WhatsApp Campaign,2025-01-04,2025-08-18,2509.1099999999997,Traffic - TRA_002,376,114
+TRA_002,Traffic,YouTube Ads,2025-01-29,2026-06-15,1143.17,Traffic - TRA_002,171,113
+TRA_003,Traffic,Affiliate Marketing,2025-02-17,2025-08-19,2727.84,Traffic - TRA_003,409,101
+TRA_003,Traffic,Amazon Marketplace,2025-01-03,2026-06-12,974.125,Traffic - TRA_003,146,102
+TRA_003,Traffic,Email Marketing,2025-02-11,2026-06-02,6536.82,Traffic - TRA_003,980,103
+TRA_003,Traffic,Facebook Ads,2025-01-28,2026-01-30,3137.08,Traffic - TRA_003,470,104
+TRA_003,Traffic,Influencer Marketing,2026-01-17,2026-02-28,1208.4299999999998,Traffic - TRA_003,181,105
+TRA_003,Traffic,Instagram Ads,2025-01-01,2026-06-12,12186.039999999999,Traffic - TRA_003,1827,106
+TRA_003,Traffic,Mobile App,2025-01-04,2026-06-05,12051.490000000002,Traffic - TRA_003,1807,107
+TRA_003,Traffic,Organic Search,2025-01-01,2026-06-12,19913.307500000003,Traffic - TRA_003,2986,108
+TRA_003,Traffic,Paid Search,2025-01-07,2026-02-18,10398.4,Traffic - TRA_003,1559,109
+TRA_003,Traffic,Referral Program,2025-01-31,2026-06-05,2236.34,Traffic - TRA_003,335,110
+TRA_003,Traffic,TikTok Ads,2025-01-03,2026-06-15,5793.335,Traffic - TRA_003,869,111
+TRA_003,Traffic,Website (Direct),2025-01-08,2026-02-21,19827.6,Traffic - TRA_003,2974,112
+TRA_003,Traffic,WhatsApp Campaign,2025-02-02,2025-07-13,214.365,Traffic - TRA_003,32,114
+TRA_003,Traffic,YouTube Ads,2025-02-10,2025-07-07,642.05,Traffic - TRA_003,96,113
+TRA_004,Traffic,Affiliate Marketing,2025-01-23,2026-02-14,1711.3,Traffic - TRA_004,256,101
+TRA_004,Traffic,Amazon Marketplace,2025-02-02,2026-01-02,989.5000000000001,Traffic - TRA_004,148,102
+TRA_004,Traffic,Email Marketing,2025-01-12,2026-02-28,15106.28,Traffic - TRA_004,2265,103
+TRA_004,Traffic,Facebook Ads,2025-01-07,2026-06-15,10117.605,Traffic - TRA_004,1517,104
+TRA_004,Traffic,Influencer Marketing,2025-02-02,2026-02-23,5369.450000000001,Traffic - TRA_004,805,105
+TRA_004,Traffic,Instagram Ads,2025-01-17,2026-06-12,5987.195,Traffic - TRA_004,898,106
+TRA_004,Traffic,Mobile App,2025-01-21,2026-02-23,8198.810000000001,Traffic - TRA_004,1229,107
+TRA_004,Traffic,Organic Search,2025-01-02,2026-06-15,15852.85,Traffic - TRA_004,2377,108
+TRA_004,Traffic,Paid Search,2025-01-07,2026-06-12,14402.914999999999,Traffic - TRA_004,2160,109
+TRA_004,Traffic,Referral Program,2025-01-30,2026-06-10,3054.7225000000008,Traffic - TRA_004,458,110
+TRA_004,Traffic,TikTok Ads,2025-02-15,2026-02-25,12083.0,Traffic - TRA_004,1812,111
+TRA_004,Traffic,Website (Direct),2025-01-02,2026-02-27,15725.245,Traffic - TRA_004,2358,112
+TRA_004,Traffic,WhatsApp Campaign,2025-02-17,2026-02-14,2155.4400000000005,Traffic - TRA_004,323,114
+TRA_004,Traffic,YouTube Ads,2025-02-27,2025-06-13,1039.3600000000001,Traffic - TRA_004,155,113
+TRA_005,Traffic,Affiliate Marketing,2025-01-05,2026-06-13,4355.8675,Traffic - TRA_005,653,101
+TRA_005,Traffic,Amazon Marketplace,2025-02-24,2026-06-03,1129.48,Traffic - TRA_005,169,102
+TRA_005,Traffic,Email Marketing,2025-01-01,2026-06-14,12760.980000000001,Traffic - TRA_005,1914,103
+TRA_005,Traffic,Facebook Ads,2025-01-03,2026-06-07,13201.345000000001,Traffic - TRA_005,1980,104
+TRA_005,Traffic,Influencer Marketing,2025-02-02,2026-01-19,3442.64,Traffic - TRA_005,516,105
+TRA_005,Traffic,Instagram Ads,2025-01-10,2026-06-06,5739.055,Traffic - TRA_005,860,106
+TRA_005,Traffic,Mobile App,2025-01-05,2026-06-11,9564.300000000001,Traffic - TRA_005,1434,107
+TRA_005,Traffic,Organic Search,2025-01-02,2026-06-09,17431.7725,Traffic - TRA_005,2614,108
+TRA_005,Traffic,Paid Search,2025-01-02,2026-06-15,9508.575,Traffic - TRA_005,1426,109
+TRA_005,Traffic,Referral Program,2025-01-13,2026-01-16,2987.4900000000002,Traffic - TRA_005,448,110
+TRA_005,Traffic,TikTok Ads,2025-01-01,2026-06-11,3294.07,Traffic - TRA_005,494,111
+TRA_005,Traffic,Website (Direct),2025-01-02,2026-06-13,12092.54,Traffic - TRA_005,1813,112
+TRA_005,Traffic,WhatsApp Campaign,2025-02-25,2025-07-22,587.71,Traffic - TRA_005,88,114
+TRA_005,Traffic,YouTube Ads,2025-06-26,2025-06-26,187.35,Traffic - TRA_005,28,113
+TRA_006,Traffic,Affiliate Marketing,2025-02-10,2026-01-26,3183.2799999999997,Traffic - TRA_006,477,101
+TRA_006,Traffic,Amazon Marketplace,2025-02-05,2026-02-23,2130.1900000000005,Traffic - TRA_006,319,102
+TRA_006,Traffic,Email Marketing,2025-02-02,2026-06-13,4580.259999999999,Traffic - TRA_006,687,103
+TRA_006,Traffic,Facebook Ads,2025-01-11,2026-06-04,6044.72,Traffic - TRA_006,906,104
+TRA_006,Traffic,Influencer Marketing,2025-01-06,2026-02-28,2345.69,Traffic - TRA_006,351,105
+TRA_006,Traffic,Instagram Ads,2025-01-01,2026-06-13,11901.1825,Traffic - TRA_006,1785,106
+TRA_006,Traffic,Mobile App,2025-01-03,2026-06-13,13806.310000000001,Traffic - TRA_006,2070,107
+TRA_006,Traffic,Organic Search,2025-01-06,2026-06-04,15148.990000000002,Traffic - TRA_006,2272,108
+TRA_006,Traffic,Paid Search,2025-01-20,2026-06-15,14575.745,Traffic - TRA_006,2186,109
+TRA_006,Traffic,Referral Program,2025-08-31,2026-06-06,1804.3200000000002,Traffic - TRA_006,270,110
+TRA_006,Traffic,TikTok Ads,2025-01-06,2026-02-25,3725.7100000000005,Traffic - TRA_006,558,111
+TRA_006,Traffic,Website (Direct),2025-01-12,2026-06-14,11955.94,Traffic - TRA_006,1793,112
+TRA_006,Traffic,WhatsApp Campaign,2025-01-05,2025-06-20,771.64,Traffic - TRA_006,115,114
+TRA_006,Traffic,YouTube Ads,2025-07-14,2026-02-25,1024.6100000000001,Traffic - TRA_006,153,113
+TRA_007,Traffic,Affiliate Marketing,2025-01-03,2026-06-09,2657.9550000000004,Traffic - TRA_007,398,101
+TRA_007,Traffic,Amazon Marketplace,2025-08-23,2026-06-09,1536.5275,Traffic - TRA_007,230,102
+TRA_007,Traffic,Email Marketing,2025-01-01,2026-06-11,11937.16,Traffic - TRA_007,1790,103
+TRA_007,Traffic,Facebook Ads,2025-01-13,2026-02-11,14368.685000000001,Traffic - TRA_007,2155,104
+TRA_007,Traffic,Influencer Marketing,2025-01-25,2026-06-10,7336.870000000001,Traffic - TRA_007,1100,105
+TRA_007,Traffic,Instagram Ads,2025-01-11,2026-06-13,4525.96,Traffic - TRA_007,678,106
+TRA_007,Traffic,Mobile App,2025-01-12,2026-06-09,7803.92,Traffic - TRA_007,1170,107
+TRA_007,Traffic,Organic Search,2025-01-13,2026-06-15,11781.459,Traffic - TRA_007,1767,108
+TRA_007,Traffic,Paid Search,2025-01-01,2026-06-14,12733.845000000001,Traffic - TRA_007,1910,109
+TRA_007,Traffic,Referral Program,2025-01-08,2026-02-10,2931.4500000000003,Traffic - TRA_007,439,110
+TRA_007,Traffic,TikTok Ads,2025-01-13,2026-06-13,11295.345000000001,Traffic - TRA_007,1694,111
+TRA_007,Traffic,Website (Direct),2025-01-05,2026-06-11,20941.25,Traffic - TRA_007,3141,112
+TRA_007,Traffic,WhatsApp Campaign,2025-02-02,2026-06-12,1249.52,Traffic - TRA_007,187,114
+TRA_008,Traffic,Affiliate Marketing,2025-07-14,2026-02-14,1218.24,Traffic - TRA_008,182,101
+TRA_008,Traffic,Amazon Marketplace,2025-01-08,2026-02-20,2626.6,Traffic - TRA_008,393,102
+TRA_008,Traffic,Email Marketing,2025-01-13,2026-02-20,3985.86,Traffic - TRA_008,597,103
+TRA_008,Traffic,Facebook Ads,2025-01-07,2026-06-14,11768.685,Traffic - TRA_008,1765,104
+TRA_008,Traffic,Influencer Marketing,2025-02-03,2026-06-10,7135.43,Traffic - TRA_008,1070,105
+TRA_008,Traffic,Instagram Ads,2025-01-12,2026-06-13,5157.280000000001,Traffic - TRA_008,773,106
+TRA_008,Traffic,Mobile App,2025-01-09,2026-06-13,8188.638,Traffic - TRA_008,1228,107
+TRA_008,Traffic,Organic Search,2025-01-01,2026-06-14,18208.255,Traffic - TRA_008,2731,108
+TRA_008,Traffic,Paid Search,2025-01-03,2026-06-06,13374.69,Traffic - TRA_008,2006,109
+TRA_008,Traffic,Referral Program,2025-07-31,2026-06-14,974.3500000000001,Traffic - TRA_008,146,110
+TRA_008,Traffic,TikTok Ads,2025-01-22,2026-06-05,8981.875,Traffic - TRA_008,1347,111
+TRA_008,Traffic,Website (Direct),2025-01-06,2026-06-11,22082.115,Traffic - TRA_008,3312,112
+TRA_008,Traffic,WhatsApp Campaign,2025-08-31,2026-02-25,2357.37,Traffic - TRA_008,353,114
+TRA_008,Traffic,YouTube Ads,2025-07-25,2026-01-04,279.8,Traffic - TRA_008,41,113
+TRA_009,Traffic,Affiliate Marketing,2025-01-15,2026-06-11,3230.34,Traffic - TRA_009,484,101
+TRA_009,Traffic,Amazon Marketplace,2025-08-27,2026-06-14,626.82,Traffic - TRA_009,94,102
+TRA_009,Traffic,Email Marketing,2025-01-14,2026-06-14,9691.605,Traffic - TRA_009,1453,103
+TRA_009,Traffic,Facebook Ads,2025-01-10,2026-06-08,9843.3775,Traffic - TRA_009,1476,104
+TRA_009,Traffic,Influencer Marketing,2025-01-04,2025-08-06,2797.64,Traffic - TRA_009,419,105
+TRA_009,Traffic,Instagram Ads,2025-01-08,2026-06-13,7788.345,Traffic - TRA_009,1168,106
+TRA_009,Traffic,Mobile App,2025-01-06,2026-02-20,5662.16,Traffic - TRA_009,849,107
+TRA_009,Traffic,Organic Search,2025-01-05,2026-06-09,11218.17,Traffic - TRA_009,1682,108
+TRA_009,Traffic,Paid Search,2025-01-20,2026-01-28,11658.595000000001,Traffic - TRA_009,1748,109
+TRA_009,Traffic,Referral Program,2025-01-18,2026-06-10,2522.59,Traffic - TRA_009,378,110
+TRA_009,Traffic,TikTok Ads,2025-07-28,2026-06-14,1244.3200000000002,Traffic - TRA_009,186,111
+TRA_009,Traffic,Website (Direct),2025-01-07,2026-06-02,14013.155,Traffic - TRA_009,2101,112
+TRA_009,Traffic,YouTube Ads,2025-02-02,2026-01-07,526.73,Traffic - TRA_009,79,113
+TRA_010,Traffic,Affiliate Marketing,2025-01-15,2026-06-15,7793.260000000002,Traffic - TRA_010,1168,101
+TRA_010,Traffic,Amazon Marketplace,2025-02-20,2026-06-04,4307.575,Traffic - TRA_010,646,102
+TRA_010,Traffic,Email Marketing,2025-02-06,2026-06-01,5763.12,Traffic - TRA_010,864,103
+TRA_010,Traffic,Facebook Ads,2025-01-01,2026-06-13,11207.83,Traffic - TRA_010,1681,104
+TRA_010,Traffic,Influencer Marketing,2025-02-15,2026-02-28,4653.05,Traffic - TRA_010,697,105
+TRA_010,Traffic,Instagram Ads,2025-01-01,2026-02-18,7604.755,Traffic - TRA_010,1140,106
+TRA_010,Traffic,Mobile App,2025-01-02,2026-06-14,5987.290000000001,Traffic - TRA_010,898,107
+TRA_010,Traffic,Organic Search,2025-01-02,2026-06-03,5578.7535,Traffic - TRA_010,836,108
+TRA_010,Traffic,Paid Search,2025-01-01,2026-06-12,14140.545,Traffic - TRA_010,2121,109
+TRA_010,Traffic,Referral Program,2025-08-10,2026-01-06,3721.7500000000005,Traffic - TRA_010,558,110
+TRA_010,Traffic,TikTok Ads,2025-01-12,2026-06-15,10984.485,Traffic - TRA_010,1647,111
+TRA_010,Traffic,Website (Direct),2025-01-02,2026-06-15,13872.795,Traffic - TRA_010,2080,112
+TRA_010,Traffic,WhatsApp Campaign,2025-01-17,2026-02-11,3770.535,Traffic - TRA_010,565,114
+TRA_010,Traffic,YouTube Ads,2025-07-17,2026-01-26,2299.3,Traffic - TRA_010,344,113

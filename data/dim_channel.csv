@@ -1,0 +1,15 @@
+Channel_Name,Channel_category,Traffic_type
+Website (Direct),Direct,Direct
+Mobile App,Owned,Direct
+Organic Search,Organic,Organic
+Paid Search,Paid,Paid
+Facebook Ads,Social,Paid
+Instagram Ads,Social,Paid
+TikTok Ads,Social,Paid
+Email Marketing,Owned,Organic
+Affiliate Marketing,Partnerships,Paid
+Influencer Marketing,Partnerships,Paid
+Amazon Marketplace,Marketplace,Paid
+Referral Program,Owned,Organic
+YouTube Ads,Social,Paid
+WhatsApp Campaign,Owned,Organic

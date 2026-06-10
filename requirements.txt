@@ -1,1 +1,4 @@
--r fastapi/requirements.txt
+fastapi
+uvicorn
+pydantic-settings
+pandas

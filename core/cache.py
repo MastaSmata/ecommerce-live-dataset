@@ -3,13 +3,13 @@ import pandas as pd
 import os
 
 # Prefer top-level app/data (when deployed), but fall back to original location
-PRIMARY_DATA_PATH = os.path.join("app", "data")
+
 
 
 @lru_cache(maxsize=32)
 def load_csv_cached(file_name: str):
     # Try primary path first
-    primary = os.path.join(PRIMARY_DATA_PATH, file_name)
+    primary = os.path.join("data", file_name)
 
     if os.path.exists(primary):
         path = primary

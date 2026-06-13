@@ -5,41 +5,38 @@ from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 
-from core.config import DATASETS, get_settings
+from core.config import DATASETS
 from services.dataset_loader import get_dataset
 from core.logger import get_logger
 
 logger = get_logger("api")
-settings = get_settings()
 
 
 # Graceful shutdown handling
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Handle startup and shutdown events"""
-    logger.info(f"Starting FastAPI app in {settings.environment} mode")
+    logger.info("Starting FastAPI app")
     yield
     logger.info("Shutting down gracefully...")
     await asyncio.sleep(1)  # Allow pending requests to complete
 
 
-# Create FastAPI app with lifespan context
+# Create FastAPI app with simple defaults
 app = FastAPI(
-    title=settings.app_title,
-    version=settings.app_version,
-    docs_url="/docs" if settings.docs_enabled else None,
-    redoc_url="/redoc" if settings.docs_enabled else None,
+    title="E-commerce Mock API",
+    version="1.0.0",
     lifespan=lifespan,
 )
 
 
 # Security middleware
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=settings.allowed_hosts)
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=["*"])
 
 # CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=settings.cors_origins,
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["GET"],
     allow_headers=["*"],
@@ -73,8 +70,7 @@ def health():
     """Health check endpoint for monitoring"""
     return {
         "status": "ok",
-        "environment": settings.environment,
-        "version": settings.app_version,
+        "version": "1.0.0",
     }
 
 
@@ -97,17 +93,19 @@ def fetch_dataset(dataset: str):
         )
 
     try:
-        df = get_dataset(DATASETS[dataset])
+        records = get_dataset(DATASETS[dataset])
 
-        if df is None:
+        if records is None:
             logger.error(f"Failed to load dataset: {dataset}")
             raise HTTPException(status_code=500, detail="Data load failure")
 
+        columns = list(records[0].keys()) if len(records) > 0 else []
+
         return {
             "dataset": dataset,
-            "rows": len(df),
-            "columns": list(df.columns),
-            "data": df.to_dict(orient="records"),
+            "rows": len(records),
+            "columns": columns,
+            "data": records,
         }
 
     except HTTPException:

@@ -1,4 +1,4 @@
-from db.query import get_table
+from core.query import get_table
 from core.logger import get_logger
 
 logger = get_logger("dataset_loader")

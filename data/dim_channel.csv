@@ -1,4 +1,4 @@
-Channel_Name,Channel_category,Traffic_type
+channel_name,channel_category,traffic_type
 Website (Direct),Direct,Direct
 Mobile App,Owned,Direct
 Organic Search,Organic,Organic

@@ -1,25 +1,35 @@
+from sqlalchemy import create_engine
 import os
-from pathlib import Path
 from dotenv import load_dotenv
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-ENV_FILE = ROOT_DIR / ".env"
-load_dotenv(dotenv_path=ENV_FILE)
+load_dotenv()
 
 
-def _required_env(name: str) -> str:
+def require(name):
     value = os.getenv(name)
     if value is None or value == "":
-        raise RuntimeError(f"Missing required environment variable: {name}")
+        raise EnvironmentError(f"Missing env var: {name}")
     return value
 
 
-# Database settings (required via environment or .env)
-DB_HOST: str = _required_env("DB_HOST")
-DB_PORT: int = int(_required_env("DB_PORT"))
-DB_NAME: str = _required_env("DB_NAME")
-DB_USER: str = _required_env("DB_USER")
-DB_PASSWORD: str = _required_env("DB_PASSWORD")
+def require_port(name, default=None):
+    value = os.getenv(name, default)
+    if value is None or value == "":
+        raise EnvironmentError(f"Missing port env var: {name}")
+    return value
+
+
+# ---------------- POSTGRES ----------------
+POSTGRES_USER = require("POSTGRES_USER")
+POSTGRES_PASSWORD = require("POSTGRES_PASSWORD")
+POSTGRES_HOST = require("POSTGRES_HOST")
+POSTGRES_PORT = require_port("POSTGRES_PORT", "5432")
+POSTGRES_DB = require("POSTGRES_NAME")
+
+db_engine = create_engine(
+    f"postgresql+psycopg2://{POSTGRES_USER}:{POSTGRES_PASSWORD}"
+    f"@{POSTGRES_HOST}:{POSTGRES_PORT}/{POSTGRES_DB}"
+)
 
 
 # Dataset configuration (immutable)
@@ -34,4 +44,3 @@ DATASETS = {
     "channels": "dim_channel",
     "campaigns": "dim_campaign",
 }
-

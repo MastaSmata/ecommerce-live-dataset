@@ -1,4 +1,4 @@
-Campaign_ID,Channel_Name,Date,Ad_Spend,Impressions,Clicks,Conversions
+campaign_id,channel_name,date,ad_spend,impressions,clicks,conversions
 BRA_001,Affiliate Marketing,1/4/2025,6.7,566,20,1
 BRA_001,Affiliate Marketing,1/30/2025,3.61,203,10,1
 BRA_001,Affiliate Marketing,6/4/2025,4.41,535,12,1
